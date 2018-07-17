@@ -18,9 +18,9 @@
       - [EIP-155](https://eips.ethereum.org/EIPS/eip-155) Simple replay attack protection 
 
     - Key management/exchange
-      - BIP-32  Hierarchical Deterministic Wallets 
-      - BIP-39  Mnemonic code for generating deterministic keys 
-      - BIP-44  Multi-Account Hierarchy for Deterministic Wallets  
+      - [BIP-32](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki)  Hierarchical Deterministic Wallets 
+      - [BIP-39](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)  Mnemonic code for generating deterministic keys 
+      - [BIP-44](https://github.com/bitcoin/bips/blob/master/bip-0044.mediawiki)  Multi-Account Hierarchy for Deterministic Wallets  
 
     - Contract interfacing EIPs
       - [ERC-165](https://eips.ethereum.org/EIPS/eip-165) - Interface detection
