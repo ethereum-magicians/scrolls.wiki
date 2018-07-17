@@ -33,7 +33,7 @@
 
 # Participants
 
-- confirmed (just means these people said they want to join - everyone can join - this is permissionless)
+- confirmed (_just means these people said they want to join - everyone can join - this is permissionless_)
    - [ligi](https://ligi.de) of [WallETH](https://walleth.org)
    - avsa of mist
 
