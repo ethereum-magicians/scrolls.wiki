@@ -5,15 +5,17 @@
 # Relevant EIPs
 - Wallet Interoperability
    - URI EIPs
-      - ERC-831 - base 
-      - ERC-681 - transactions
-      - ERC-961 - token definitions
+      - [ERC-831](https://eips.ethereum.org/EIPS/eip-831) - base 
+      - [ERC-681](https://eips.ethereum.org/EIPS/eip-681) - transactions
+      - ERC-961 - WIP - token definitions
+      - ERC-1001 - WIP - keys
+
 
     - Addresses
-      - ERC-55 Address Checksums (category for this?)
+      - [ERC-55](https://eips.ethereum.org/EIPS/eip-55) Address Checksums (category for this?)
 
     - Transactions
-      - EIP-155 Simple replay attack protection 
+      - [EIP-155](https://eips.ethereum.org/EIPS/eip-155) Simple replay attack protection 
 
     - Key management/exchange
       - BIP-32  Hierarchical Deterministic Wallets 
@@ -21,9 +23,9 @@
       - BIP-44  Multi-Account Hierarchy for Deterministic Wallets  
 
     - Contract interfacing EIPs
-      - ERC-165 - Interface detection
-      - ERC-20 - Tokens
-      - ERC-721 - NFTs
+      - [ERC-165](https://eips.ethereum.org/EIPS/eip-165) - Interface detection
+      - [ERC-20](https://eips.ethereum.org/EIPS/eip-20) - Tokens
+      - [ERC-721](https://eips.ethereum.org/EIPS/eip-721) - NFTs
 
 # Online discussion links
 
