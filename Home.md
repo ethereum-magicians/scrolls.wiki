@@ -1,6 +1,6 @@
 # Purpose of this wiki
 
-This wiki should be the 
+This wiki should be the archive of the ethereum magicans. So fellows interested in certain topics can get information without having to process tons of chat and forum text.
 
 # Communication channels
 
