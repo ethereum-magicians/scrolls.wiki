@@ -35,7 +35,7 @@
 
 - confirmed (_just means these people said they want to join - everyone can join - this is permissionless_)
    - [ligi](https://ligi.de) of [WallETH](https://walleth.org)
-   - avsa of mist
+   - [avsa](https://github.com/alexvandesande) of [mist](https://github.com/ethereum/mist)
 
 - potential
    - [JARRAÐ HOPΞ](https://twitter.com/jarradhope) of [status](https://status.im)
