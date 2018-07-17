@@ -31,6 +31,18 @@
 
 - https://ethereum-magicians.org/t/forming-a-ring-wallet-developers/733
 
+# Data sources
+
+- [Ethereum Lists Organisation](https://github.com/ethereum-lists) - token lists, 4byte directory, ..
+- [MEW Ethereum Lists](https://github.com/myEtherWallet/ethereum-lists) - A repository for maintaining lists of things like malicious URLs, fake token addresses, and so forth.
+- [TrustWallet/tokens](https://github.com/TrustWallet/tokens) - Directory of ERC20 token images
+
+# Libraries
+
+- [KEthereum](https://github.com/walleth/kethereum) - Kotlin Ethereum library - especially useful for Android wallets
+- [go ethereum](https://github.com/ethereum/go-ethereum) - provides e.g. light client as a library for Android and iOS
+- [web3j](https://github.com/web3j/web3j) - Lightweight Java and Android library for integration with Ethereum clients
+
 # Participants
 
 - confirmed (_just means these people said they want to join - everyone can join - this is permissionless_)
