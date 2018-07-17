@@ -48,11 +48,11 @@
 - confirmed (_just means these people said they want to join - everyone can join - this is permissionless_)
    - [ligi](https://ligi.de) of [WallETH](https://walleth.org)
    - [avsa](https://github.com/alexvandesande) of [mist](https://github.com/ethereum/mist)
+   - [Pedro Gomes](https://github.com/pedrouid) of [walletconnect](https://walletconnect.org)
 
 - potential
    - [JARRAÐ HOPΞ](https://twitter.com/jarradhope) of [status](https://status.im)
    - [tayvano](https://github.com/tayvano) of [MyCrypto](https://mycrypto.com)
-   - [Pedro Gomes](https://github.com/pedrouid) of [walletconnect](https://walletconnect.org)
    - [https://github.com/prusnak](https://github.com/prusnak) of [TREZOR](https://trezor.io)
    - [Richard Burton](https://twitter.com/ricburton) of [BalanceIO](https://balance.io)
    - [Viktor Radchenko](https://twitter.com/vikmeup) of [Trust Wallet](https://trustwalletapp.com)
