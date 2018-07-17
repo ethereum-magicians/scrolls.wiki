@@ -13,3 +13,4 @@ This wiki should be the archive of the ethereum magicans. So fellows interested 
 - Security Ring – improve smart contract and dapp security 
 - Signaling Ring – research and identify relevant signals, develop resources to consolidate signals and news in a trusted community forum, develop EIP(s) to integrate signaling with the technical governance process + Core Devs decision making.
 - Fund Recovery Ring – research and develop technical frameworks for the recovery of stuck funds 
+- [Ring Template](Ring-Template) - template for ring pages
