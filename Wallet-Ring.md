@@ -49,6 +49,7 @@
    - [ligi](https://ligi.de) of [WallETH](https://walleth.org)
    - [avsa](https://github.com/alexvandesande) of [mist](https://github.com/ethereum/mist)
    - [Pedro Gomes](https://github.com/pedrouid) of [walletconnect](https://walletconnect.org)
+   - [pascuin](https://github.com/pascuin) of [AirGap](https://airgap.it)
 
 - potential
    - [JARRAÐ HOPΞ](https://twitter.com/jarradhope) of [status](https://status.im)
