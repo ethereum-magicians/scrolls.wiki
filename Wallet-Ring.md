@@ -53,7 +53,7 @@
 - potential
    - [JARRAÐ HOPΞ](https://twitter.com/jarradhope) of [status](https://status.im)
    - [tayvano](https://github.com/tayvano) of [MyCrypto](https://mycrypto.com)
-   - [https://github.com/prusnak](https://github.com/prusnak) of [TREZOR](https://trezor.io)
+   - [Pavol Rusnak](https://github.com/prusnak) of [TREZOR](https://trezor.io)
    - [Richard Burton](https://twitter.com/ricburton) of [BalanceIO](https://balance.io)
    - [Viktor Radchenko](https://twitter.com/vikmeup) of [Trust Wallet](https://trustwalletapp.com)
    - [kumavis](https://twitter.com/kumavis_) of [Metamask](https://metamask.io)
