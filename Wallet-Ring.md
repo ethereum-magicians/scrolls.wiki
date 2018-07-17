@@ -3,29 +3,29 @@
 - Improve general UX (e.g. by agreeing on design languages and patterns)
 
 # Relevant EIPs
-- Wallet Interoperability
-   - URI EIPs
-      - [ERC-831](https://eips.ethereum.org/EIPS/eip-831) - base 
-      - [ERC-681](https://eips.ethereum.org/EIPS/eip-681) - transactions
-      - ERC-961 - WIP - token definitions
-      - ERC-1001 - WIP - keys
+
+- URI EIPs
+  - [ERC-831](https://eips.ethereum.org/EIPS/eip-831) - base 
+  - [ERC-681](https://eips.ethereum.org/EIPS/eip-681) - transactions
+  - ERC-961 - WIP - token definitions
+  - ERC-1001 - WIP - keys
 
 
-    - Addresses
-      - [ERC-55](https://eips.ethereum.org/EIPS/eip-55) Address Checksums (category for this?)
+- Addresses
+  - [ERC-55](https://eips.ethereum.org/EIPS/eip-55) Address Checksums (category for this?)
 
-    - Transactions
-      - [EIP-155](https://eips.ethereum.org/EIPS/eip-155) Simple replay attack protection 
+  - Transactions
+  - [EIP-155](https://eips.ethereum.org/EIPS/eip-155) Simple replay attack protection 
 
-    - Key management/exchange
-      - [BIP-32](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki)  Hierarchical Deterministic Wallets 
-      - [BIP-39](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)  Mnemonic code for generating deterministic keys 
-      - [BIP-44](https://github.com/bitcoin/bips/blob/master/bip-0044.mediawiki)  Multi-Account Hierarchy for Deterministic Wallets  
+- Key management/exchange
+  - [BIP-32](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki)  Hierarchical Deterministic Wallets 
+  - [BIP-39](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)  Mnemonic code for generating deterministic keys 
+  - [BIP-44](https://github.com/bitcoin/bips/blob/master/bip-0044.mediawiki)  Multi-Account Hierarchy for Deterministic Wallets  
 
-    - Contract interfacing EIPs
-      - [ERC-165](https://eips.ethereum.org/EIPS/eip-165) - Interface detection
-      - [ERC-20](https://eips.ethereum.org/EIPS/eip-20) - Tokens
-      - [ERC-721](https://eips.ethereum.org/EIPS/eip-721) - NFTs
+- Contract interfacing EIPs
+  - [ERC-165](https://eips.ethereum.org/EIPS/eip-165) - Interface detection
+  - [ERC-20](https://eips.ethereum.org/EIPS/eip-20) - Tokens
+  - [ERC-721](https://eips.ethereum.org/EIPS/eip-721) - NFTs
 
 # Online discussion links
 
