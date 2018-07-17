@@ -1,1 +1,3 @@
-Welcome to the scrolls wiki!
+# Rings
+
+- [Wallet Ring](Wallet-Ring)
