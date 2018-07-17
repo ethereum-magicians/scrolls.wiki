@@ -14,7 +14,7 @@
 - Addresses
   - [ERC-55](https://eips.ethereum.org/EIPS/eip-55) Address Checksums (category for this?)
 
-  - Transactions
+- Transactions
   - [EIP-155](https://eips.ethereum.org/EIPS/eip-155) Simple replay attack protection 
 
 - Key management/exchange
