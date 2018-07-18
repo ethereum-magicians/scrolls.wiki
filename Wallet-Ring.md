@@ -51,6 +51,7 @@
    - [avsa](https://github.com/alexvandesande) of [mist](https://github.com/ethereum/mist)
    - [Pedro Gomes](https://github.com/pedrouid) of [walletconnect](https://walletconnect.org)
    - [pascuin](https://github.com/pascuin) of [AirGap](https://airgap.it)
+   - [hacktar](https://github.com/hacktar) of [inzhoop](https://www.inzhoop.com)
 
 - potential
    - [JARRAÐ HOPΞ](https://twitter.com/jarradhope) of [status](https://status.im)
@@ -61,5 +62,4 @@
    - [kumavis](https://twitter.com/kumavis_) of [Metamask](https://metamask.io)
    - [Peter Jihoon Kim](https://twitter.com/petejkim) of toshi and [CipherBrowser](https://twitter.com/CipherBrowser) 
    - ? of [imToken](https://token.im)
-   - [hacktar](https://github.com/hacktar) of [inzhoop](https://www.inzhoop.com)
    
