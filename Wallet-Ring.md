@@ -53,10 +53,10 @@
    - [pascuin](https://github.com/pascuin) of [AirGap](https://airgap.it)
    - [hacktar](https://github.com/hacktar) of [inzhoop](https://www.inzhoop.com)
    - [stskeeps](https://github.com/stskeeps) of [Zippie](https://zippie.org)
+   - [tayvano](https://github.com/tayvano) and [jspence425](https://github.com/jspence425) of [MyCrypto](https://mycrypto.com)
 
 - potential
    - [JARRAÐ HOPΞ](https://twitter.com/jarradhope) of [status](https://status.im)
-   - [tayvano](https://github.com/tayvano) of [MyCrypto](https://mycrypto.com)
    - [Pavol Rusnak](https://github.com/prusnak) of [TREZOR](https://trezor.io)
    - [Richard Burton](https://twitter.com/ricburton) of [BalanceIO](https://balance.io)
    - [Viktor Radchenko](https://twitter.com/vikmeup) of [Trust Wallet](https://trustwalletapp.com)
