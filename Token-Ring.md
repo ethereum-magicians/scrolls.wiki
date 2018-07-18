@@ -6,4 +6,6 @@ Coordinate token standards.
 
 # Online discussion links
 
+* https://ethereum-magicians.org/t/forming-a-ring-token-standards/798
+
 # Participants
