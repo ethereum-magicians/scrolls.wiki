@@ -52,6 +52,7 @@
    - [Pedro Gomes](https://github.com/pedrouid) of [walletconnect](https://walletconnect.org)
    - [pascuin](https://github.com/pascuin) of [AirGap](https://airgap.it)
    - [hacktar](https://github.com/hacktar) of [inzhoop](https://www.inzhoop.com)
+   - [stskeeps](https://github.com/stskeeps) of [Zippie](https://zippie.org)
 
 - potential
    - [JARRAÐ HOPΞ](https://twitter.com/jarradhope) of [status](https://status.im)
