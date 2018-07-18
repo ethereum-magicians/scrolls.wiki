@@ -26,6 +26,7 @@
   - [ERC-165](https://eips.ethereum.org/EIPS/eip-165) - Interface detection
   - [ERC-20](https://eips.ethereum.org/EIPS/eip-20) - Tokens
   - [ERC-721](https://eips.ethereum.org/EIPS/eip-721) - NFTs
+  - [ERC-1066](1066) - Status codes for Ethereum smart contracts.
 
 # Online discussion links
 
