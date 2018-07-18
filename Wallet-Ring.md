@@ -8,8 +8,8 @@
   - [831](https://eips.ethereum.org/EIPS/eip-831) - base 
   - [681](https://eips.ethereum.org/EIPS/eip-681) - transactions
   - 961 - WIP - token definitions
-  - 1001 - WIP - keys
-  - 1192 - WIP - Standard interface for reading & cancelling subscription payments
+  - [1001](1001) - WIP - keys
+  - [1192](1192) - WIP - Standard interface for reading & cancelling subscription payments
 
 
 - Addresses
