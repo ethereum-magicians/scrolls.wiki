@@ -5,17 +5,17 @@
 # Relevant EIPs
 
 - URI EIPs
-  - [ERC-831](https://eips.ethereum.org/EIPS/eip-831) - base 
-  - [ERC-681](https://eips.ethereum.org/EIPS/eip-681) - transactions
-  - ERC-961 - WIP - token definitions
-  - ERC-1001 - WIP - keys
+  - [831](https://eips.ethereum.org/EIPS/eip-831) - base 
+  - [681](https://eips.ethereum.org/EIPS/eip-681) - transactions
+  - 961 - WIP - token definitions
+  - 1001 - WIP - keys
 
 
 - Addresses
-  - [ERC-55](https://eips.ethereum.org/EIPS/eip-55) Address Checksums (category for this?)
+  - [55](https://eips.ethereum.org/EIPS/eip-55) Address Checksums (category for this?)
 
 - Transactions
-  - [EIP-155](https://eips.ethereum.org/EIPS/eip-155) Simple replay attack protection 
+  - [155](https://eips.ethereum.org/EIPS/eip-155) Simple replay attack protection 
 
 - Key management/exchange
   - [BIP-32](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki)  Hierarchical Deterministic Wallets 
@@ -23,10 +23,10 @@
   - [BIP-44](https://github.com/bitcoin/bips/blob/master/bip-0044.mediawiki)  Multi-Account Hierarchy for Deterministic Wallets  
 
 - Contract interfacing EIPs
-  - [ERC-165](https://eips.ethereum.org/EIPS/eip-165) - Interface detection
-  - [ERC-20](https://eips.ethereum.org/EIPS/eip-20) - Tokens
-  - [ERC-721](https://eips.ethereum.org/EIPS/eip-721) - NFTs
-  - [ERC-1066](1066) - Status codes for Ethereum smart contracts.
+  - [165](https://eips.ethereum.org/EIPS/eip-165) - Interface detection
+  - [20](https://eips.ethereum.org/EIPS/eip-20) - Tokens
+  - [721](https://eips.ethereum.org/EIPS/eip-721) - NFTs
+  - [1066](1066) - Status codes for Ethereum smart contracts.
 
 # Online discussion links
 
