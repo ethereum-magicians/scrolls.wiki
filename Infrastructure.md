@@ -1,0 +1,22 @@
+This documents the infrastructure owned / maintained by EthMagicians.
+
+## Github Organization
+
+Those who choose to list profiles publicly: [ethereum-magicians/people](https://github.com/orgs/ethereum-magicians/people)
+
+Owners: jpitts, ligi, bmann
+
+## Domain Name
+
+Registered by jpitts.
+
+## Discourse Forum
+
+Setup by jpitts.
+
+## Donations
+
+Collect donations for running meetings and infrastructure expenses https://donations.ethereum-magicians.org
+
+- hosted on Netlify. Netlify account owned by bmann, jpitts is admin.
+- wallet is a multisig owned by jpitts, bmann has second signature
