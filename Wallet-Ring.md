@@ -37,6 +37,7 @@
 - [Ethereum Lists Organisation](https://github.com/ethereum-lists) - token lists, 4byte directory, ..
 - [MEW Ethereum Lists](https://github.com/myEtherWallet/ethereum-lists) - A repository for maintaining lists of things like malicious URLs, fake token addresses, and so forth.
 - [TrustWallet/tokens](https://github.com/TrustWallet/tokens) - Directory of ERC20 token images
+- [imToken/Token Profile](https://github.com/consenlabs/token-profile) -  More about tokens details.
 
 # Libraries
 
