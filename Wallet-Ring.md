@@ -65,3 +65,11 @@
    - [Peter Jihoon Kim](https://twitter.com/petejkim) of toshi and [CipherBrowser](https://twitter.com/CipherBrowser) 
    - [Ben He](https://twitter.com/beenhero) of [imToken](https://token.im)
    
+# Meetings
+## 0 (Virtual)
+### Timing
+TBD
+### Agenda
+Please put your agenda items here
+* We as wallet developers need contract metadata. How do we get contract deployers to [publish their contract metadata JSON](https://github.com/ethereum-lists/tokens/issues/115)? Can we introduce some quality stamp/seal that is displayed next to contracts/tokens that indicates quality attributes like published metadata/verified code, ..?
+* EIPs in WIP stage: [1066](1066) [1192](1192) [1001](1001) [961](961)
