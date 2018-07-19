@@ -8,8 +8,8 @@ There was a [GDoc](https://docs.google.com/spreadsheets/d/1mjuoKQrCv5qD4EfXq9-C2
 
 - 10am Arrival, breakfast, name tags
 - 10:25am Welcome to the event
-- 10:30am Jamie Pitts reviews principles and motivation, Nick Johnson informs EIP process
-- 11:30am Unconference Planning
+- 10:30am Jamie Pitts reviews principles and motivation, Nick Johnson informs EIP process [video](https://view.ly/v/bp3zeK89jiLT)
+- 11:30am Unconference Planning [pitching sessions video](https://view.ly/v/ucPgkp6AFTIn)
 - 12:30pm LUNCH
 - 1:30pm 
   - Main room:
@@ -27,3 +27,32 @@ There was a [GDoc](https://docs.google.com/spreadsheets/d/1mjuoKQrCv5qD4EfXq9-C2
 Many went to Republic Berlin for dinner.
 
 # July 15th Sunday Day Two
+
+- 10am Arrive, breakfast, name tags
+- 10:25am Welcome
+- 10:30am Magi Discussion, hosted by Greg Colvin 
+- 11:30am
+  - Main room: Education
+  - Side room: Fund Recovery
+  - Overflow: Taco Basic Income, EIP/ERC Groups, Matt
+- 12:30pm
+  - Main room - Lightning Talks 1:
+  - DAPP UX & Adoption, Josef [video](https://view.ly/v/0M9pNB7nxS6s) + [forum thread + slides](https://ethereum-magicians.org/t/dapp-ux-adoption/722)
+  - Web3 Tech Stack, Jack Platt [video] + [forum thread + slides]
+  - Technical Challenges in Receiving / Measuring Signals, Phil & Griff [video] + [forum thread + slides]
+  - Side room: EVM Evolution, Greg & Lane
+- 1:30pm LUNCH
+  - Overflow: Griff talks Dappnode
+- 2:30pm 
+  - Main room: Working Groups
+  - Side room: Improve the Node, OSS Block Explorer, Jay & Ben
+  - Overflow: Tokens as Gas - Gert, Human Readable Machine Verifiable Transaction Requests - Pedro
+- 3:30pm
+  - Main room - Lightning Talks 2:
+  - ERC 1066 Status Codes, Brooke [video](https://view.ly/v/eljSU6DKXpyC) + [forum thread + slides](https://ethereum-magicians.org/t/lightning-talk-ethereum-status-codes-erc-1066/770)
+  - Building on Casper, Ben
+  - Crypto Collectables Sustainability, Zach
+  - Sol EVM, Johba
+  - Side room: Distributed Governance, Tim & Lane
+  - Overflow: No more W-ETH - Remco, Bounties
+- 4:30pm Reconvene & wrap up circle [video](https://view.ly/v/48QiNovKZP0W)
