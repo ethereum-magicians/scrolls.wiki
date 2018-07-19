@@ -41,7 +41,7 @@ Many went to Republic Berlin for dinner.
   - Main room - Lightning Talks 1:
   - DAPP UX & Adoption, Josef [video](https://view.ly/v/0M9pNB7nxS6s) + [forum thread + slides](https://ethereum-magicians.org/t/dapp-ux-adoption/722)
   - Web3 Tech Stack, Jack Platt [forum thread + slides]
-  - Technical Challenges in Receiving / Measuring Signals, Phil & Griff [forum thread + slides] - [video covers Web3 & signalling](https://view.ly/v/0M9pNB7nxS6s)
+  - Technical Challenges in Receiving / Measuring Signals, Phil & Griff [forum thread + slides](https://ethereum-magicians.org/t/lightning-talks-signaling-technical-challenges-with-measuring-sentiment/728) - [video covers Web3 & signalling](https://view.ly/v/0M9pNB7nxS6s)
   - Side room: EVM Evolution, Greg & Lane
 - 1:30pm LUNCH
   - Overflow: Griff talks Dappnode
