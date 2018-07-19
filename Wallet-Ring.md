@@ -4,26 +4,26 @@
 
 # Relevant EIPs
 
-- Contract interfacing EIPs
+## Contract interfacing EIPs
   - [165](https://eips.ethereum.org/EIPS/eip-165) - Interface detection
   - [20](https://eips.ethereum.org/EIPS/eip-20) - Tokens
   - [721](https://eips.ethereum.org/EIPS/eip-721) - NFTs
   - [1066](1066) - WIP - Status codes for Ethereum smart contracts.
   - [1192](1192) - WIP - Standard interface for reading & cancelling subscription payments
 
-- URI EIPs
+## URI EIPs
   - [831](https://eips.ethereum.org/EIPS/eip-831) - base 
   - [681](https://eips.ethereum.org/EIPS/eip-681) - transactions
   - 961 - WIP - token definitions
   - [1001](1001) - WIP - keys
 
-- Addresses
+## Addresses
   - [55](https://eips.ethereum.org/EIPS/eip-55) Address Checksums (category for this?)
 
-- Transactions
+## Transactions
   - [155](https://eips.ethereum.org/EIPS/eip-155) Simple replay attack protection 
 
-- Key management/exchange
+## Key management/exchange
   - [BIP-32](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki)  Hierarchical Deterministic Wallets 
   - [BIP-39](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)  Mnemonic code for generating deterministic keys 
   - [BIP-44](https://github.com/bitcoin/bips/blob/master/bip-0044.mediawiki)  Multi-Account Hierarchy for Deterministic Wallets  
