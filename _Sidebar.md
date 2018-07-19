@@ -1,5 +1,5 @@
 - [Meetings](Meetings)
-- [Principles](Principles-of-the-Fellowshop)
+- [Principles](Principles-of-the-Fellowship)
 
 Elsewhere:
 
