@@ -6,6 +6,8 @@ There was a [GDoc](https://docs.google.com/spreadsheets/d/1mjuoKQrCv5qD4EfXq9-C2
 
 # July 14th Saturday Day One
 
+We had the Main room with projector and sound system, and the Side room around the corner. The Main room was a full coverage space, with livestream rolling the whole time and expectations that photos would be taken and posted. The Side room was meant to be a non-digital space, with Chatham house rules (quotes, but no attribution to the person). The Overflow was outside at the picnic tables.
+
 - 10am Arrival, breakfast, name tags
 - 10:25am Welcome to the event
 - 10:30am Jamie Pitts reviews principles and motivation, Nick Johnson informs EIP process [video](https://view.ly/v/bp3zeK89jiLT)
@@ -20,7 +22,7 @@ There was a [GDoc](https://docs.google.com/spreadsheets/d/1mjuoKQrCv5qD4EfXq9-C2
 - 3:30pm AFTERNOON BREAK
 - 4:00pm
   - We split the group in half and had the same discussion twice with two sets of people.
-  - Main room: Ethereum roadmap
+  - Main room: Ethereum roadmap [part 1 video](https://view.ly/v/WFlkV5z60g2c) + [part 2 video](https://view.ly/v/VSHOIs5wT9J0)
   - Side room: Stuck Ether
 - 5:00pm Brief re-convene of participants
 
@@ -30,7 +32,7 @@ Many went to Republic Berlin for dinner.
 
 - 10am Arrive, breakfast, name tags
 - 10:25am Welcome
-- 10:30am Magi Discussion, hosted by Greg Colvin 
+- 10:30am Magi Discussion, hosted by Greg Colvin [video](https://view.ly/v/W8JKtoa2MUnw)
 - 11:30am
   - Main room: Education
   - Side room: Fund Recovery
@@ -38,8 +40,8 @@ Many went to Republic Berlin for dinner.
 - 12:30pm
   - Main room - Lightning Talks 1:
   - DAPP UX & Adoption, Josef [video](https://view.ly/v/0M9pNB7nxS6s) + [forum thread + slides](https://ethereum-magicians.org/t/dapp-ux-adoption/722)
-  - Web3 Tech Stack, Jack Platt [video] + [forum thread + slides]
-  - Technical Challenges in Receiving / Measuring Signals, Phil & Griff [video] + [forum thread + slides]
+  - Web3 Tech Stack, Jack Platt [forum thread + slides]
+  - Technical Challenges in Receiving / Measuring Signals, Phil & Griff [forum thread + slides] - [video covers Web3 & signalling](https://view.ly/v/0M9pNB7nxS6s)
   - Side room: EVM Evolution, Greg & Lane
 - 1:30pm LUNCH
   - Overflow: Griff talks Dappnode
@@ -56,3 +58,9 @@ Many went to Republic Berlin for dinner.
   - Side room: Distributed Governance, Tim & Lane
   - Overflow: No more W-ETH - Remco, Bounties
 - 4:30pm Reconvene & wrap up circle [video](https://view.ly/v/48QiNovKZP0W)
+
+## Sponsors
+
+The [Web3 Foundation](http://web3.foundation) was the Host Organization on the ground in Berlin, and sponsored breakfast and lunch both days.
+
+[Santiment](http://santiment.net) sponsored the video crew (Matteo, Anton, 
