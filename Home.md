@@ -10,6 +10,7 @@ The [projects](https://github.com/ethereum-magicians/scrolls/projects) can be us
 
 - [gitter.im/ethereum-magicians](https://gitter.im/ethereum-magicians) - gitter chat
 - [ethereum-magicians.org](https://ethereum-magicians.org) - Discourse forum
+- [viewly/ethereum-magicians](https://view.ly/c/2e49c34e9de9bfa2) - video channel on Viewly
 
 # Rings
 
