@@ -63,5 +63,5 @@
    - [Viktor Radchenko](https://twitter.com/vikmeup) of [Trust Wallet](https://trustwalletapp.com)
    - [kumavis](https://twitter.com/kumavis_) of [Metamask](https://metamask.io)
    - [Peter Jihoon Kim](https://twitter.com/petejkim) of toshi and [CipherBrowser](https://twitter.com/CipherBrowser) 
-   - ? of [imToken](https://token.im)
+   - [Ben He](https://twitter.com/beenhero) of [imToken](https://token.im)
    
