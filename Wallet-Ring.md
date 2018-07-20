@@ -57,6 +57,7 @@
    - [tayvano](https://github.com/tayvano) and [jspence425](https://github.com/jspence425) of [MyCrypto](https://mycrypto.com)
    - [Paul Bouchon](https://github.com/bitpshr) and [Bruno Barbieri](https://github.com/brunobar79) of [Metamask](https://metamask.io)
    - [Mark Pereira](https://github.com/markspereira) of [tenzorum](https://tenzorum.org)
+   - [Joshua Hannan](https://github.com/joshuahannan)
 
 - potential
    - [JARRAÐ HOPΞ](https://twitter.com/jarradhope) of [status](https://status.im)
