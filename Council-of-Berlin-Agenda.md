@@ -2,7 +2,17 @@ The Council of Berlin was held July 14th to 15th, 2018 at [c-base](http://c-base
 
 Friday evening, July 13th, Boris organized a casual meeting at Prater Biergarten.
 
-There was a [GDoc](https://docs.google.com/spreadsheets/d/1mjuoKQrCv5qD4EfXq9-C24pT20OJQBgO9p8JxYTlFqI/edit#gid=0) created to list the agenda
+There was a [GDoc](https://docs.google.com/spreadsheets/d/1mjuoKQrCv5qD4EfXq9-C24pT20OJQBgO9p8JxYTlFqI/edit#gid=0) created to list the agenda.
+
+# Feedback & Coverage
+
+- [Wrap up & request for feedback post]()
+- [Coindesk article by Rachel](https://www.coindesk.com/ethereums-most-heated-tech-debate-is-proving-its-far-from-over/) plus [Jamie's forum post & discussion on EthMagicians](https://ethereum-magicians.org/t/coindesk-article-about-stuck-ether-and-efforts-to-unstuck-the-process/805)
+- MP's post to ECF Review, [EthMagicians: the importance of community and activism](https://medium.com/ecf-review/ethmagicians-the-importance-of-community-and-activism-2e632f26a836)
+- Lane's [Day 1 takeaways](https://twitter.com/lrettig/status/1018217058713128962) and [Day 2 takeaways](https://twitter.com/lrettig/status/1018588025981427713)
+- ADD YOUR BLOG OR TWITTER FEEDBACK LINK
+
+<hr/>
 
 # July 14th Saturday Day One
 
@@ -59,8 +69,10 @@ Many went to Republic Berlin for dinner.
   - Overflow: No more W-ETH - Remco, Bounties
 - 4:30pm Reconvene & wrap up circle [video](https://view.ly/v/48QiNovKZP0W)
 
-## Sponsors
+## Sponsors & Donations
 
-The [Web3 Foundation](http://web3.foundation) was the Host Organization on the ground in Berlin, and sponsored breakfast and lunch both days.
+Host organization [Web3 Foundation](https://web3.foundation), including sponsorship of breakfast and lunch on both days.
 
-[Santiment](http://santiment.net) sponsored the video crew (Matteo, Anton, 
+Video crew & streaming sponsor [Santiment](http://santiment.net), who covered the three person crew on both days.
+
+Community sponsors (who donated at least 1 ETH) include [Giveth](http://giveth.io), [Livepeer](http://livepeer.org), [OST](https://ost.com/), and [Golem](https://golem.network/). Thank you to everyone that [donated](https://donations.ethereum-magicians.org) as individuals as well.
