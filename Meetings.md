@@ -2,6 +2,10 @@
 
 ## Council of Prague
 
+TBD - 2 days before DevCon4
+
+* [Agenda](Council-of-Prague-Agenda)
+
 # Past
 
 ## Council of Berlin
