@@ -18,5 +18,6 @@ The [projects](https://github.com/ethereum-magicians/scrolls/projects) can be us
 - [Token ring](Token-Ring) - coordinate token standards
 - Security Ring – improve smart contract and dapp security 
 - Signaling Ring – research and identify relevant signals, develop resources to consolidate signals and news in a trusted community forum, develop EIP(s) to integrate signaling with the technical governance process + Core Devs decision making.
-- Fund Recovery Ring – research and develop technical frameworks for the recovery of stuck funds 
+- Fund Recovery Ring – research and develop technical frameworks for the recovery of stuck funds
+- Funders Ring - building methods to most effectively provide resources to the ecosystem 
 - [Ring Template](Ring-Template) - template for ring pages
