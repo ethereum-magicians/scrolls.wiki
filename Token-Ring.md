@@ -4,6 +4,26 @@ Coordinate token standards.
 
 # Relevant EIPs
 
+## Final
+
+* https://eips.ethereum.org/EIPS/eip-20
+* https://eips.ethereum.org/EIPS/eip-721
+
+## Non-Final
+
+* https://eips.ethereum.org/EIPS/eip-777
+* https://eips.ethereum.org/EIPS/eip-884
+* https://eips.ethereum.org/EIPS/eip-902
+* https://eips.ethereum.org/EIPS/eip-918
+* https://eips.ethereum.org/EIPS/eip-1046
+* https://eips.ethereum.org/EIPS/eip-1047
+* https://eips.ethereum.org/EIPS/eip-1080
+* https://eips.ethereum.org/EIPS/eip-1155
+* https://eips.ethereum.org/EIPS/eip-1175
+* https://eips.ethereum.org/EIPS/eip-1178
+* https://eips.ethereum.org/EIPS/eip-1203
+
+
 # Online discussion links
 
 * https://ethereum-magicians.org/t/forming-a-ring-token-standards/798
