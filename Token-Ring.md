@@ -1,6 +1,10 @@
 # Purpose
 
-Coordinate token standards.
+* Coordinate token standards.
+* Help each other write great token standards.
+* Advice and peer review.
+* Overview of token standards.
+* Prevent things from turning into a mess :)
 
 # Relevant EIPs
 
