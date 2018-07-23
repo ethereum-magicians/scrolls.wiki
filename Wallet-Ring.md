@@ -58,7 +58,7 @@
    - [Paul Bouchon](https://github.com/bitpshr) and [Bruno Barbieri](https://github.com/brunobar79) of [Metamask](https://metamask.io)
    - [Mark Pereira](https://github.com/markspereira) of [tenzorum](https://tenzorum.org)
    - [Joshua Hannan](https://github.com/joshuahannan)
-
+   - [Richard Meissner](https://github.com/rmeissner) and [Tobias Schubotz](https://github.com/tschubotz) of [Gnosis Safe](https://safe.gnosis.io)
 - potential
    - [JARRAÐ HOPΞ](https://twitter.com/jarradhope) of [status](https://status.im)
    - [Pavol Rusnak](https://github.com/prusnak) of [TREZOR](https://trezor.io)
