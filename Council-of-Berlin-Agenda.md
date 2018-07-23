@@ -10,6 +10,7 @@ There was a [GDoc](https://docs.google.com/spreadsheets/d/1mjuoKQrCv5qD4EfXq9-C2
 - [Coindesk article by Rachel](https://www.coindesk.com/ethereums-most-heated-tech-debate-is-proving-its-far-from-over/) plus [Jamie's forum post & discussion on EthMagicians](https://ethereum-magicians.org/t/coindesk-article-about-stuck-ether-and-efforts-to-unstuck-the-process/805)
 - MP's post to ECF Review, [EthMagicians: the importance of community and activism](https://medium.com/ecf-review/ethmagicians-the-importance-of-community-and-activism-2e632f26a836)
 - Lane's [Day 1 takeaways](https://twitter.com/lrettig/status/1018217058713128962) and [Day 2 takeaways](https://twitter.com/lrettig/status/1018588025981427713)
+- Adeola's Medium post [How I used #blackgirlmagic to become an Ethereum Magician](https://medium.com/@adeolaogunwole/how-i-used-blackgirlmagic-to-become-an-ethereum-magician-b52b4f108c41)
 - ADD YOUR BLOG OR TWITTER FEEDBACK LINK
 
 <hr/>
@@ -24,11 +25,11 @@ We had the Main room with projector and sound system, and the Side room around t
 - 11:30am Unconference Planning [pitching sessions video](https://view.ly/v/ucPgkp6AFTIn)
 - 12:30pm LUNCH
 - 1:30pm 
-  - Main room:
-  - Side room:
+  - Main room: Login, Identity, Wallets, Ben - [forum thread](https://ethereum-magicians.org/t/logins-wallets-and-identity/718) & VIDEO LINK NEEDED
+  - Side room: Developer Experience, Brooke & Lane - [forum thread](https://ethereum-magicians.org/t/developer-experience-session-1-30pm-on-saturday/759)
 - 2:30pm
-  - Main room:
-  - Side room:
+  - Main room: Social Scalability & Wealth distribution - [forum thread](https://ethereum-magicians.org/t/social-scalability-and-wealth-distribution-session/743) & VIDEO LINK NEEDED
+  - Side room: Core EIPs vs. Implementation, EIP/ERC Groups - Nick - [forum thread](https://ethereum-magicians.org/t/core-eips-vs-implementation-eip-erc-groups/719/1)
 - 3:30pm AFTERNOON BREAK
 - 4:00pm
   - We split the group in half and had the same discussion twice with two sets of people.
@@ -44,7 +45,7 @@ Many went to Republic Berlin for dinner.
 - 10:25am Welcome
 - 10:30am Magi Discussion, hosted by Greg Colvin [video](https://view.ly/v/W8JKtoa2MUnw)
 - 11:30am
-  - Main room: Education
+  - Main room: Education, Adeola - [forum thread](https://ethereum-magicians.org/t/education-session-outtakes-list-of-resources/724/5) & VIDEO LINK NEEDED
   - Side room: Fund Recovery
   - Overflow: Taco Basic Income, EIP/ERC Groups, Matt
 - 12:30pm
@@ -56,13 +57,13 @@ Many went to Republic Berlin for dinner.
 - 1:30pm LUNCH
   - Overflow: Griff talks Dappnode
 - 2:30pm 
-  - Main room: Working Groups
+  - Main room: Working Groups, Boris & VIDEO LINK NEEDED
   - Side room: Improve the Node, OSS Block Explorer, Jay & Ben
   - Overflow: Tokens as Gas - Gert, Human Readable Machine Verifiable Transaction Requests - Pedro
 - 3:30pm
   - Main room - Lightning Talks 2:
   - ERC 1066 Status Codes, Brooke [video](https://view.ly/v/eljSU6DKXpyC) + [forum thread + slides](https://ethereum-magicians.org/t/lightning-talk-ethereum-status-codes-erc-1066/770)
-  - Building on Casper, Ben
+  - Building on Casper, Ben - [forum thread](https://ethereum-magicians.org/t/ben-building-on-casper/730)
   - Crypto Collectables Sustainability, Zach
   - Sol EVM, Johba
   - Side room: Distributed Governance, Tim & Lane
