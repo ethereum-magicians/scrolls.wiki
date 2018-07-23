@@ -23,6 +23,9 @@ Coordinate token standards.
 * https://eips.ethereum.org/EIPS/eip-1178
 * https://eips.ethereum.org/EIPS/eip-1203
 
+## PRs
+
+* https://github.com/ethereum/EIPs/issues/1180
 
 # Online discussion links
 
