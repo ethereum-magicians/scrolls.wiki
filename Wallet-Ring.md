@@ -59,6 +59,8 @@
    - [Mark Pereira](https://github.com/markspereira) of [tenzorum](https://tenzorum.org)
    - [Joshua Hannan](https://github.com/joshuahannan)
    - [Richard Meissner](https://github.com/rmeissner) and [Tobias Schubotz](https://github.com/tschubotz) of [Gnosis Safe](https://safe.gnosis.io)
+   - [Mikhail Dobrokhvalov](https://github.com/Dobrokhvalov) of [Quid Wallet](http://quidwallet.com) and [eth2.io](https://eth2.io)
+
 - potential
    - [JARRAÐ HOPΞ](https://twitter.com/jarradhope) of [status](https://status.im)
    - [Pavol Rusnak](https://github.com/prusnak) of [TREZOR](https://trezor.io)
