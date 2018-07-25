@@ -10,8 +10,6 @@ There was a [GDoc](https://docs.google.com/spreadsheets/d/1mjuoKQrCv5qD4EfXq9-C2
 - [Coindesk article by Rachel](https://www.coindesk.com/ethereums-most-heated-tech-debate-is-proving-its-far-from-over/) plus [Jamie's forum post & discussion on EthMagicians](https://ethereum-magicians.org/t/coindesk-article-about-stuck-ether-and-efforts-to-unstuck-the-process/805)
 - MP's post to ECF Review, [EthMagicians: the importance of community and activism](https://medium.com/ecf-review/ethmagicians-the-importance-of-community-and-activism-2e632f26a836)
 - Lane's [Day 1 takeaways](https://twitter.com/lrettig/status/1018217058713128962) and [Day 2 takeaways](https://twitter.com/lrettig/status/1018588025981427713)
-- Adeola's Medium post [How I used #blackgirlmagic to become an Ethereum Magician](https://medium.com/@adeolaogunwole/how-i-used-blackgirlmagic-to-become-an-ethereum-magician-b52b4f108c41)
-- ADD YOUR BLOG OR TWITTER FEEDBACK LINK
 
 <hr/>
 
@@ -45,7 +43,7 @@ Many went to Republic Berlin for dinner.
 - 10:25am Welcome
 - 10:30am Magi Discussion, hosted by Greg Colvin [video](https://view.ly/v/W8JKtoa2MUnw)
 - 11:30am
-  - Main room: Education, Adeola - [forum thread](https://ethereum-magicians.org/t/education-session-outtakes-list-of-resources/724/5) & VIDEO LINK NEEDED
+  - Main room: Education, Adeola - [forum thread](https://ethereum-magicians.org/t/education-session-outtakes-list-of-resources/724/5) & [video](https://view.ly/v/QnTXbksPcigM)
   - Side room: Fund Recovery
   - Overflow: Taco Basic Income, EIP/ERC Groups, Matt
 - 12:30pm
