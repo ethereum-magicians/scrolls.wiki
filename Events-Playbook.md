@@ -2,7 +2,9 @@ We have three gatherings per year. Spring EthCC, Summer special / unique, and Fa
 
 ## Who can organize events?
 
-The tautology is something like,  
+The tautology is something like, EthMagicians self-organize events, so if you organize an event, you're a Magician.
+
+We do need usage of donations to be OK'd, a commitment to transparency, a commitment to inclusion, and a general goal of running a low cost to participants event.
 
 ## Announcing an Event
 
@@ -10,12 +12,17 @@ Go to the [Meetings](Meetings) page and put in a link for a new event. That page
 
 ## Interest and Registration
 
-It can be useful to invite people to say they will be coming in the forum and/or public participant list on the agenda (see the Smart Contract Security thread), but you will want to have registration
+It can be useful to invite people to say they will be coming in the forum and/or public participant list on the agenda (see the [Smart Contract Security thread](https://ethereum-magicians.org/t/wiki-gathering-of-security-community/433) for lots of people chiming in they want to attend), but you will want to have registration to understand a couple of things:
+
+- how many people are coming / do you have room for
+- food sensitivities / how much food & drink to have on hand
+
+Tools for registration:
 
 * Google Form
-* Picatic
+* [Picatic](http://picatic.com) - Boris has a [sample for Council of Berlin](https://www.picatic.com/ethmagicians-summer2018-berlin) and can [add you to the FEM team](https://www.picatic.com/team/1893/) / help with setup 
 
-It's important to note
+It's important to note that registration is not required to attend and participate.
 
 ## Host Organization
 
