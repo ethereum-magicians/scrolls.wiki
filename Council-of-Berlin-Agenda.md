@@ -25,7 +25,7 @@ We had the Main room with projector and sound system, and the Side room around t
 - 11:30am Unconference Planning [pitching sessions video](https://view.ly/v/ucPgkp6AFTIn)
 - 12:30pm LUNCH
 - 1:30pm 
-  - Main room: Login, Identity, Wallets, Ben - [forum thread](https://ethereum-magicians.org/t/logins-wallets-and-identity/718) & VIDEO LINK NEEDED
+  - Main room: Login, Identity, Wallets, Ben - [forum thread](https://ethereum-magicians.org/t/logins-wallets-and-identity/718) & [video of post-lunch session intro and login session](https://view.ly/v/ZICBx62MbHdh)
   - Side room: Developer Experience, Brooke & Lane - [forum thread](https://ethereum-magicians.org/t/developer-experience-session-1-30pm-on-saturday/759)
 - 2:30pm
   - Main room: Social Scalability & Wealth distribution - [forum thread](https://ethereum-magicians.org/t/social-scalability-and-wealth-distribution-session/743) & VIDEO LINK NEEDED
