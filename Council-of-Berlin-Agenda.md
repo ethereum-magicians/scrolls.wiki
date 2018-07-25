@@ -28,7 +28,7 @@ We had the Main room with projector and sound system, and the Side room around t
   - Main room: Login, Identity, Wallets, Ben - [forum thread](https://ethereum-magicians.org/t/logins-wallets-and-identity/718) & [video of post-lunch session intro and login session](https://view.ly/v/ZICBx62MbHdh)
   - Side room: Developer Experience, Brooke & Lane - [forum thread](https://ethereum-magicians.org/t/developer-experience-session-1-30pm-on-saturday/759)
 - 2:30pm
-  - Main room: Social Scalability & Wealth distribution - [forum thread](https://ethereum-magicians.org/t/social-scalability-and-wealth-distribution-session/743) & VIDEO LINK NEEDED
+  - Main room: Social Scalability & Wealth distribution, Lane - [forum thread](https://ethereum-magicians.org/t/social-scalability-and-wealth-distribution-session/743) & [video](https://view.ly/v/MOc2hze3iIyQ)
   - Side room: Core EIPs vs. Implementation, EIP/ERC Groups - Nick - [forum thread](https://ethereum-magicians.org/t/core-eips-vs-implementation-eip-erc-groups/719/1)
 - 3:30pm AFTERNOON BREAK
 - 4:00pm
