@@ -61,6 +61,7 @@
    - [Richard Meissner](https://github.com/rmeissner) and [Tobias Schubotz](https://github.com/tschubotz) of [Gnosis Safe](https://safe.gnosis.io)
    - [Mikhail Dobrokhvalov](https://github.com/Dobrokhvalov) of [Quid Wallet](http://quidwallet.com) and [eth2.io](https://eth2.io)
    - [Thibaut S](https://github.com/Tbaut) of [Parity](https://www.parity.io/) [fether](https://github.com/paritytech/fether) and [signer](https://github.com/paritytech/parity-signer)
+   - [Alex Kern](https://github.com/kern) of [Cleargraph](https://github.com/dsys)
 
 - potential
    - [JARRAÐ HOPΞ](https://twitter.com/jarradhope) of [status](https://status.im)
