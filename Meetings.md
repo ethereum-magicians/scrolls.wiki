@@ -8,6 +8,11 @@ TBD - 2 days before DevCon4
 
 * [Agenda](Council-of-Prague-Agenda)
 
+_Note: there appears to be space being made available at DevCon4 on "Day 0" for community to hold events & meetings, so we may use that as our Day 2_
+
+Other DevCon4 adjacent events:
+* Zippie wallet clients meeting TBD
+
 # Past
 
 ## Council of Berlin
