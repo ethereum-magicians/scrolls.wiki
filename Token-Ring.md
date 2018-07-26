@@ -35,6 +35,7 @@
 # Online discussion links
 
 * https://ethereum-magicians.org/t/forming-a-ring-token-standards/798
+* https://github.com/ethereum-magicians/scrolls/wiki/Token-Ring
 
 # Participants
 
@@ -50,12 +51,12 @@
 ## Desired
 
 * Anyone working on token standards
-* Anyone 
+* Anyone interested in token standards
 
 # Events
 
 As per IETF model, everything discussed in physical meetings will be passed through the digital communication channels for the whole community to discuss before it is accepted.
 
-### Berlin 
+### Berlin September 7 - 9.
 
 The first physical meeting of the Token Ring is planned to coincide with [EthBerlin](https://ethberlin.com/).
