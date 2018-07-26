@@ -46,3 +46,16 @@
 * TBD (Zeppelin) [@ZeppelinOrg](https://twitter.com/ZeppelinOrg)
 * Jason Civalleri (MyCrypto, spl.yt)
 * Jacob Evans (0x Project) [@dekz](https://twitter.com/dekz)
+
+## Desired
+
+* Anyone working on token standards
+* Anyone 
+
+# Events
+
+As per IETF model, everything discussed in physical meetings will be passed through the digital communication channels for the whole community to discuss before it is accepted.
+
+### Berlin 
+
+The first physical meeting of the Token Ring is planned to coincide with [EthBerlin](https://ethberlin.com/).
