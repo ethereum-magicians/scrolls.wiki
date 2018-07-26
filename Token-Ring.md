@@ -48,6 +48,7 @@
 * Jason Civalleri (MyCrypto, spl.yt)
 * Jacob Evans (0x Project) [@dekz](https://twitter.com/dekz)
 * Pablo Ruiz (Polymath) [@pabloruiz55] (https://twitter.com/pabloruiz55)
+* Philippe Castonguay (Horizon Games) [@PhABC](https://twitter.com/PhABCD)
 
 ## Desired
 
