@@ -44,3 +44,4 @@
 * Jordi Baylina (Giveth) [@jbaylina](https://twitter.com/jbaylina)
 * TBD (Zeppelin) [@ZeppelinOrg](https://twitter.com/ZeppelinOrg)
 * Jason Civalleri (MyCrypto, spl.yt)
+* Jacob Evans (0x Project) [@dekz](https://twitter.com/dekz)
