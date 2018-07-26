@@ -2,6 +2,12 @@ _Anyone is welcome to organize a Ring or regional meeting. See the [Events Playb
 
 # Next
 
+## ETHSecurity Unconference (Security Ring)
+
+Thursday September 6, 2018
+
+https://ethereum-magicians.org/t/wiki-gathering-of-security-community/433
+
 ## Council of Prague
 
 TBD - 2 days before DevCon4
