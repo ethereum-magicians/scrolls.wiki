@@ -9,14 +9,16 @@ Research and identify relevant signals, develop resources to consolidate signals
 
 # Data sources
 
+– https://github.com/Giveth/ethereum-signal-aggregator
+
 # Libraries
 
 # Participants
 
 - confirmed (_just means these people said they want to join - everyone can join - this is permissionless_)
-   - [arrose]
-   - [deamme]
-   - [MaxSemenchuk]
-   - [MadeofTin]
+   - [Anna Rose](https://github.com/arrose)
+   - [Deam](https://github.com/deamme)
+   - [Max Semenchuk](https://github.com/MaxSemenchuk)
+   - [James Hancock](https://github.com/MadeofTin)
    
 # Meetings
