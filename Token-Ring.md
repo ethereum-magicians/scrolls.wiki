@@ -8,6 +8,8 @@
 
 # Relevant EIPs
 
+[Token standards list](https://github.com/PhABC/ethereum-token-standards-list/blob/master/README.md)
+
 ## Final
 
 * https://eips.ethereum.org/EIPS/eip-20
