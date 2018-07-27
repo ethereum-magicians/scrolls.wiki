@@ -14,11 +14,9 @@ Research and identify relevant signals, develop resources to consolidate signals
 # Libraries
 
 # Participants
-
-- confirmed (_just means these people said they want to join - everyone can join - this is permissionless_)
-   - [Anna Rose](https://github.com/arrose)
-   - [Deam](https://github.com/deamme)
-   - [Max Semenchuk](https://github.com/MaxSemenchuk)
-   - [James Hancock](https://github.com/MadeofTin)
+- [Anna Rose](https://github.com/arrose)
+- [Deam](https://github.com/deamme)
+- [Max Semenchuk](https://github.com/MaxSemenchuk)
+- [James Hancock](https://github.com/MadeofTin)
    
 # Meetings
