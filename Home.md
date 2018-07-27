@@ -14,11 +14,11 @@ The [projects](https://github.com/ethereum-magicians/scrolls/projects) can be us
 
 # Rings
 
-Rings are what we call Working Groups in our community. Read [How to Form a Ring](HOWTO-Form-A-Ring) but the short version is, create a new page modeled after the [Ring Template](Ring-Template).
+Rings are what we call Working Groups in our community. Read [How to Form a Ring](HOWTO-Form-A-Ring) but the short version is, create a new page modelled after the [Ring Template](Ring-Template).
 
 - [Wallet Ring](Wallet-Ring) – improve interoperability and wider UX
 - [Token ring](Token-Ring) - coordinate token standards
 - Security Ring – improve smart contract and dapp security 
-- [EthSignals Ring](EthSignals-Ring) – research and identify relevant signals, develop resources to consolidate signals and news in a trusted community forum, develop EIP(s) to integrate signaling with the technical governance process + Core Devs decision making.
+- [EthSignals Ring](EthSignals-Ring) – research and identify relevant signals, develop resources to consolidate signals and news in a trusted community forum, develop EIP(s) to integrate signalling with the technical governance process + Core Devs decision making.
 - Fund Recovery Ring – research and develop technical frameworks for the recovery of stuck funds
 - Funders Ring - building methods to most effectively provide resources to the ecosystem 
