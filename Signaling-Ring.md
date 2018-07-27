@@ -9,7 +9,7 @@ Research and identify relevant signals, develop resources to consolidate signals
 
 # Data sources
 
-– https://github.com/Giveth/ethereum-signal-aggregator
+- https://github.com/Giveth/ethereum-signal-aggregator
 
 # Libraries
 
