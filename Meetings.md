@@ -8,6 +8,10 @@ Thursday September 6, 2018
 
 https://ethereum-magicians.org/t/wiki-gathering-of-security-community/433
 
+## Token Ring (around ETHBerlin)
+
+- Mentioned on [Token Ring home page](https://github.com/ethereum-magicians/scrolls/wiki/Token-Ring)
+
 ## Council of Prague
 
 TBD - 2 days before DevCon4
