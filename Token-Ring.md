@@ -21,6 +21,7 @@
 * https://eips.ethereum.org/EIPS/eip-884
 * https://eips.ethereum.org/EIPS/eip-902
 * https://eips.ethereum.org/EIPS/eip-918
+* https://eips.ethereum.org/EIPS/eip-998
 * https://eips.ethereum.org/EIPS/eip-1046
 * https://eips.ethereum.org/EIPS/eip-1047
 * https://eips.ethereum.org/EIPS/eip-1080
