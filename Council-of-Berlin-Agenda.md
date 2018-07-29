@@ -6,10 +6,12 @@ There was a [GDoc](https://docs.google.com/spreadsheets/d/1mjuoKQrCv5qD4EfXq9-C2
 
 # Feedback & Coverage
 
-- [Wrap up & request for feedback post]()
+- [Wrap up & request for feedback post](https://ethereum-magicians.org/t/council-of-berlin-wrap-up-request-for-feedback/847) on the forum
 - [Coindesk article by Rachel](https://www.coindesk.com/ethereums-most-heated-tech-debate-is-proving-its-far-from-over/) plus [Jamie's forum post & discussion on EthMagicians](https://ethereum-magicians.org/t/coindesk-article-about-stuck-ether-and-efforts-to-unstuck-the-process/805)
 - MP's post to ECF Review, [EthMagicians: the importance of community and activism](https://medium.com/ecf-review/ethmagicians-the-importance-of-community-and-activism-2e632f26a836)
 - Lane's [Day 1 takeaways](https://twitter.com/lrettig/status/1018217058713128962) and [Day 2 takeaways](https://twitter.com/lrettig/status/1018588025981427713)
+- A gallery of images [on the Berlin Council github site](https://ethereum-magicians.github.io/berlin-council/gallery/)
+- Matt Lockyer's [Google Photo album](https://photos.app.goo.gl/7X5npB8MALhhXx6j7)
 
 <hr/>
 
