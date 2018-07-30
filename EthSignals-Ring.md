@@ -1,5 +1,5 @@
 # Purpose
-Research and identify relevant signals, develop resources to consolidate signals and news in a trusted community forum, build tools to help the Core Devs decision making process.
+Research and identify relevant signals, develop resources to consolidate signals and news in a trusted community forum, & build tools to help the Core Devs decision making process.
 
 # Relevant EIPs
 
