@@ -62,9 +62,9 @@
    - [Mikhail Dobrokhvalov](https://github.com/Dobrokhvalov) of [Quid Wallet](http://quidwallet.com) and [eth2.io](https://eth2.io)
    - [Thibaut S](https://github.com/Tbaut) of [Parity](https://www.parity.io/) [fether](https://github.com/paritytech/fether) and [signer](https://github.com/paritytech/parity-signer)
    - [Alex Kern](https://github.com/kern) of [Cleargraph](https://github.com/dsys)
+   - [JARRAÐ HOPΞ](https://twitter.com/jarradhope) of [status](https://status.im)
 
 - potential
-   - [JARRAÐ HOPΞ](https://twitter.com/jarradhope) of [status](https://status.im)
    - [Pavol Rusnak](https://github.com/prusnak) of [TREZOR](https://trezor.io)
    - [Richard Burton](https://twitter.com/ricburton) of [BalanceIO](https://balance.io)
    - [Viktor Radchenko](https://twitter.com/vikmeup) of [Trust Wallet](https://trustwalletapp.com)
