@@ -22,6 +22,7 @@ _Note: there appears to be space being made available at DevCon4 on "Day 0" for 
 
 Other DevCon4 adjacent events:
 * Zippie wallet clients meeting TBD
+* Oct 26 - 28th Status Hackathon https://hackathon.status.im/
 
 # Past
 
