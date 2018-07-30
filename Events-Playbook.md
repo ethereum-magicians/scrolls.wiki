@@ -43,8 +43,6 @@ Responsibilities include:
 
 Ideally we sign up Host Organizations ahead of time as one of the first things along side of location and timing. The Summer Council will be our experimental one that doesn't stand alongside other events, so will be in most need of this. Regional or Ring events are also going to need this outside of the EthCC and Devcon events.
 
-## Sessions
-
 ## Food & Catering
 
 You don't have to include food, but it can be useful to keep people focused and are good social / getting to know each other opportunities.
@@ -104,8 +102,16 @@ Here are some ideas for extras that aren't needed to run an event, but can be co
 
 A pre-conference or post-conference dinner is a great idea, and will happen naturally. It can be an opportunity for a sponsor to host, can be self organized, can showcase a regional cuisine or activity, etc.
 
+## Sessions
+
+WIP
+
+
 ## Running the Event
 
-Name Tags
+- Name Tags
+- Markers
+- Index Cards for Unconference Session Planning
+- Tape
 
 WIP
