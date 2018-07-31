@@ -82,3 +82,4 @@ Please put your agenda items here
 * How do we [deal with duplications in token symbols](https://github.com/ethereum-lists/tokens/issues/32#issuecomment-406279721) - Don't we allow new tokens with a symbol that already exists to protect users? Other means to distinguish between tokens that have the same symbol?
 * [EIP-1102](1102): Opt-in provider access
 * EIPs in WIP stage: [1066](1066) [1192](1192) [1001](1001) [961](961)
+* Authenticating dApp users without a browser extension with [eth-local](https://github.com/ChainSafeSystems/eth-local) 
