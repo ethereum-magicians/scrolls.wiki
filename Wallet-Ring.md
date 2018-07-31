@@ -63,7 +63,7 @@
    - [Thibaut S](https://github.com/Tbaut) of [Parity](https://www.parity.io/) [fether](https://github.com/paritytech/fether) and [signer](https://github.com/paritytech/parity-signer)
    - [Alex Kern](https://github.com/kern) of [Cleargraph](https://github.com/dsys)
    - [JARRAÐ HOPΞ](https://twitter.com/jarradhope) of [status](https://status.im)
-   - [Aidan Hyman](https://github.com/ChainSafeSystems) & [Greg Markou](https://github.com/gregthegreek)of [eth-local](https://github.com/ChainSafeSystems/eth-local)
+   - [Aidan Hyman](https://github.com/ChainSafeSystems) & [Greg Markou](https://github.com/gregthegreek) of [eth-local](https://github.com/ChainSafeSystems/eth-local)
 
 - potential
    - [Pavol Rusnak](https://github.com/prusnak) of [TREZOR](https://trezor.io)
