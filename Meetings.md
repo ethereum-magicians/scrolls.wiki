@@ -1,6 +1,6 @@
 _Anyone is welcome to organize a Ring or regional meeting. See the [Events Playbook](Events-Playbook) and post to the forum to gather interest and feedback_
 
-# Next
+# Upcoming
 
 ## ETHSecurity Unconference (Security Ring)
 
