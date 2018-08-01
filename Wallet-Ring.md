@@ -64,13 +64,13 @@
    - [Alex Kern](https://github.com/kern) of [Cleargraph](https://github.com/dsys)
    - [JARRAÐ HOPΞ](https://twitter.com/jarradhope) of [status](https://status.im)
    - [Aidan Hyman](https://github.com/ChainSafeSystems) & [Greg Markou](https://github.com/gregthegreek) of [eth-local](https://github.com/ChainSafeSystems/eth-local) & [WeiPay](https://github.com/ChainSafeSystems/WeiPay)
+   - [Ben He](https://twitter.com/beenhero) of [imToken](https://token.im)
 
 - potential
    - [Pavol Rusnak](https://github.com/prusnak) of [TREZOR](https://trezor.io)
    - [Richard Burton](https://twitter.com/ricburton) of [BalanceIO](https://balance.io)
    - [Viktor Radchenko](https://twitter.com/vikmeup) of [Trust Wallet](https://trustwalletapp.com)
    - [Peter Jihoon Kim](https://twitter.com/petejkim) of toshi and [CipherBrowser](https://twitter.com/CipherBrowser) 
-   - [Ben He](https://twitter.com/beenhero) of [imToken](https://token.im)
    
 # Meetings
 ## 0 (Virtual)
