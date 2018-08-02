@@ -30,6 +30,6 @@ _If you are part of a Ring, please indicate that you will be attending / would l
 
 ## Participants & Unconference Topics
 
-Pet3rpan from @Tenzorum
+- Pet3rpan from @Tenzorum
 
 _Please feel free to publicly add yourself as a participant, and the Rings, EIPs, and topics that you're interested in. To try and do some work ahead of time, if there is an Unconference Session you would like to convene, please also add the title / brief description._
