@@ -49,7 +49,7 @@
 
 - confirmed (_just means these people said they want to join - everyone can join - this is permissionless_)
    - [ligi](https://ligi.de) of [WallETH](https://walleth.org)
-   - [avsa](https://github.com/alexvandesande) of [mist](https://github.com/ethereum/mist)
+   - [avsa](https://github.com/alexvandesande), [Ev](https://github.com/evertonfraga) of [Mist](https://github.com/ethereum/mist)
    - [Pedro Gomes](https://github.com/pedrouid) of [walletconnect](https://walletconnect.org)
    - [pascuin](https://github.com/pascuin) of [AirGap](https://airgap.it)
    - [hacktar](https://github.com/hacktar) of [inzhoop](https://www.inzhoop.com)
