@@ -46,6 +46,7 @@
 
 * Remco Bloemen (0x Project) [@recmo](https://twitter.com/recmo)
 * Matt Lockyer (Composable Tokens) [@mattdlockyer](https://twitter.com/mattdlockyer)
+* Nick Mudge (Mokens / Composable Tokens) [@mudgen](https://twitter.com/mudgen)
 * Jordi Baylina (Giveth) [@jbaylina](https://twitter.com/jbaylina)
 * TBD (Zeppelin) [@ZeppelinOrg](https://twitter.com/ZeppelinOrg)
 * Jason Civalleri (MyCrypto, spl.yt)
@@ -57,6 +58,11 @@
 
 * Anyone working on token standards
 * Anyone interested in token standards
+
+# Communities
+
+[NFTy Magicians](https://discord.gg/cmxj9Kx)
+[NFT Gitter](https://gitter.im/ETH-NFT/Lobby)
 
 # Events
 
