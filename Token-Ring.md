@@ -61,8 +61,8 @@
 
 # Communities
 
-[NFTy Magicians](https://discord.gg/cmxj9Kx)
-[NFT Gitter](https://gitter.im/ETH-NFT/Lobby)
+* [NFTy Magicians](https://discord.gg/cmxj9Kx)
+* [NFT Gitter](https://gitter.im/ETH-NFT/Lobby)
 
 # Events
 
