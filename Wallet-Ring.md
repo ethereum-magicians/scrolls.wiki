@@ -65,6 +65,8 @@
    - [JARRAÐ HOPΞ](https://twitter.com/jarradhope) of [status](https://status.im)
    - [Aidan Hyman](https://github.com/ChainSafeSystems) & [Greg Markou](https://github.com/gregthegreek) of [eth-local](https://github.com/ChainSafeSystems/eth-local) & [WeiPay](https://github.com/ChainSafeSystems/WeiPay)
    - [Ben He](https://twitter.com/beenhero) and [Philipp Seifert](https://twitter.com/Philiff) of [imToken](https://token.im)
+   - [James Sangalli](https://github.com/james-sangalli) of [AlphaWallet](https://github.com/alpha-wallet)
+
 
 - potential
    - [Pavol Rusnak](https://github.com/prusnak) of [TREZOR](https://trezor.io)
