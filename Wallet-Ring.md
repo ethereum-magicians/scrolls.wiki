@@ -75,6 +75,7 @@
    - [Peter Jihoon Kim](https://twitter.com/petejkim) of toshi and [CipherBrowser](https://twitter.com/CipherBrowser) 
    - jaxx
    - BRD
+   - Opera Crypto
    
 # Meetings
 ## 0 (Virtual)
