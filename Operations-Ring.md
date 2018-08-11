@@ -6,4 +6,4 @@
 
 # How to get involved
 
-- To volunteer please DM jpitts or boris on the [Forum](https://ethereum-magicians.org/)
+- To volunteer please DM the [Operations Ring Group on the Forum](https://ethereum-magicians.org/groups/operations-ring)
