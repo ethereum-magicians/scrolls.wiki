@@ -1,30 +1,19 @@
-Held ahead of [DevCon4](https://devcon4.ethereum.org/) which takes place Oct 30 - Nov 2nd, in Prague, Czech Republic.
+Held ahead of [DevCon4](https://devcon4.ethereum.org/) which takes place Oct 30 - Nov 2nd, in Prague, Czech Republic. We are planning for space for 150 people, meeting Oct 28 - 30th.
 
-We are expecting
-
-Please see
-
-## Details
-- Oct 28th
-- Oct 29th
-- Oct 30th
-  - This is also "Day 0" of DevCon, so we MAY have space available to present and convene there, or we may do wrap up presentations there end of day but start the day offsite
-- Venue: TBD
-- Participants: planning for 150
-
-Join the discussion: [EthMagicians Forum](https://ethereum-magicians.org/t/council-of-prague-announcement/1006)
-
-## Registration
-
-Please register to help us plan venue space and catering needs, as well as to communicate updates via email as we finalize planning for the event. 
+Please see the following links
+- [Website](https://ethereumevents.global/events/2018-council-of-prague/) 
+- [Registration](https://www.picatic.com/ethmagicians-prague-2018) 
+- Discussion on [EthMagicians Forum](https://ethereum-magicians.org/t/council-of-prague-announcement/1006)
 
 ## Donations & Sponsorship
 
 Donations are always welcome via the [donations page](https://donations.ethereum-magicians.org). We recommend the equivalent of $50USD per participant to help cover food costs, but any amount is welcome.
 
+We currently have the various costs and sponsorship opportunities listed below. If you are interested in sponsoring, please [message the Operations Ring](https://ethereum-magicians.org/groups/operations-ring).
+
 ### Host Organization
 
-Our Host Organization is JosefJ and his company Polynom. Thank you for being our representative on the ground in Prague, helping to organize venue and food, and accepting fiat on our behalf.
+Our Host Organization is JosefJ and his company [Polynom](http://polynom.com/). Thank you for being our representative on the ground in Prague, helping to organize venue and food, and accepting fiat on our behalf.
 
 ### Venue
 
