@@ -66,6 +66,7 @@
    - [Aidan Hyman](https://github.com/ChainSafeSystems) & [Greg Markou](https://github.com/gregthegreek) of [eth-local](https://github.com/ChainSafeSystems/eth-local) & [WeiPay](https://github.com/ChainSafeSystems/WeiPay)
    - [Ben He](https://twitter.com/beenhero) and [Philipp Seifert](https://twitter.com/Philiff) of [imToken](https://token.im)
    - [James Sangalli](https://github.com/james-sangalli) of [AlphaWallet](https://github.com/alpha-wallet)
+   - [Peter Murray](https://github.com/yarrumretep) of [AlephWallet](https://alephwallet.io)
 
 
 - potential
