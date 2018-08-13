@@ -67,7 +67,7 @@
    - [Ben He](https://twitter.com/beenhero) and [Philipp Seifert](https://twitter.com/Philiff) of [imToken](https://token.im)
    - [James Sangalli](https://github.com/james-sangalli) of [AlphaWallet](https://github.com/alpha-wallet)
    - [Peter Murray](https://github.com/yarrumretep) of [AlephWallet](https://alephwallet.io)
-
+   - [Julien Niset](https://github.com/juniset) of [Argent](http://www.argent.im)
 
 - potential
    - [Pavol Rusnak](https://github.com/prusnak) of [TREZOR](https://trezor.io)
