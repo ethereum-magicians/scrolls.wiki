@@ -25,7 +25,7 @@ Available!
 
 ### Food
 
-Available!
+Available x2!
 
 ### Community Sponsors
 
