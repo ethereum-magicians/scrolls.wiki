@@ -45,7 +45,7 @@ A list of current (if any) EIPs that are relevant to this Ring. EIPs may belong 
 
 ## Membership Requirements
 
-Once one or more leads is identified and at least 3 members are interested, including the lead, in participating.
+Following the creation of the Charter. Once one or more leads is identified and at least 3 members are interested (including the lead) in participating continue forming the Ring.
 
 *reminder*
 >There is no formal membership in the Fellowship of Ethereum Magicians. Participation is open to all. This participation may be by on-line contribution, attendance at face-to-face sessions, or both. Anyone from the Internet community who has the time and interest is urged to participate in meetings and any of its on-line working group (Rings of both types) discussions. Participation is by individual technical contributors, rather than by formal representatives of organizations.
