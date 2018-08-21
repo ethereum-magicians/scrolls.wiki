@@ -52,7 +52,7 @@ Following the creation of the Charter. Once one or more leads is identified and 
 
 ## Create a new wiki page called YOUR Ring
 
-Model it after the [Ring Template](Ring-Template). Link it to the front page of this wiki with a copy of your charter.
+Model it after the [Ring Charter Template](Ring-Charter-Template). Link it to the front page of this wiki with a copy of your charter.
 
 ## Write a forum post announcing it
 
