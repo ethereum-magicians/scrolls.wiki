@@ -15,13 +15,19 @@ We currently have the various costs and sponsorship opportunities listed below. 
 
 Our Host Organization is JosefJ and his company [Polynom](http://polynom.com/). Thank you for being our representative on the ground in Prague, helping to organize venue and food, and accepting fiat on our behalf.
 
+### Sustaining Sponsors
+
+The [Ethereum Community Fund (ECF)](https://ecf.network) has stepped up to support the next three Magicians' events, starting with Prague. [Read the full announcement](https://ethereumevents.global/events/2018-council-of-prague/#august-29th-2018-ethereum-community-fund-signs-up-as-sustaining-sponsor)
+
 ### Venue
 
 Available!
 
-### Video Crew & Livestreaming
+### Video Crew
 
-Available!
+[ChronoLogic](https://chronologic.network/) is providing an in-kind sponsorship by through video coverage and editing services.
+
+### Livestreaming
 
 ### Food
 
