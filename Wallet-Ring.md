@@ -51,6 +51,7 @@
    - [ligi](https://ligi.de) of [WallETH](https://walleth.org)
    - [avsa](https://github.com/alexvandesande), [Ev](https://github.com/evertonfraga) of [Mist](https://github.com/ethereum/mist)
    - [Pedro Gomes](https://github.com/pedrouid) of [walletconnect](https://walletconnect.org)
+   - [subtly](https://github.com/subtly)
    - [pascuin](https://github.com/pascuin) of [AirGap](https://airgap.it)
    - [hacktar](https://github.com/hacktar) of [inzhoop](https://www.inzhoop.com)
    - [stskeeps](https://github.com/stskeeps) of [Zippie](https://zippie.org)
