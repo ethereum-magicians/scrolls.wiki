@@ -1,4 +1,4 @@
-Held ahead of [DevCon4](https://devcon4.ethereum.org/) which takes place Oct 30 - Nov 2nd, in Prague, Czech Republic. We are planning for space for 150 people, meeting Oct 28 - 30th.
+Held ahead of [DevCon4](https://devcon4.ethereum.org/) which takes place Oct 30 - Nov 2nd, in Prague, Czech Republic. We are planning for space for 150 people, meeting Oct 29th, pre-day Oct. 28th  and EIPs & Interopability track with [Status Hackathon](https://hackathon.status.im).
 
 Please see the following links
 - [Website](https://ethereumevents.global/events/2018-council-of-prague/) 
@@ -21,13 +21,15 @@ The [Ethereum Community Fund (ECF)](https://ecf.network) has stepped up to suppo
 
 ### Venue
 
-Available!
+[Status](https://status.im) is our Venue Sponsor, extending their rental of the National House Smichov to support the full day Council on October 29th, and welcoming participants throughout their hackathon in the _EIPs & Interoperability_ track. [Announcement](https://ethereumevents.global/events/2018-council-of-prague/#september-4th-2018-joint-venue-with-status-hackathon-registration-open)
 
 ### Video Crew
 
-[ChronoLogic](https://chronologic.network/) is providing an in-kind sponsorship by through video coverage and editing services.
+[ChronoLogic](https://chronologic.network/) is providing an in-kind sponsorship by through video coverage and editing services. [Announcement](https://ethereumevents.global/events/2018-council-of-prague/#august-31st-2018-chronologic-provides-in-kind-sponsorship-for-video-coverage--editing)
 
 ### Livestreaming
+
+Available!
 
 ### Food
 
@@ -43,8 +45,9 @@ We actively recognize Community Sponsors that contribute a minimum of 1 ETH.
 
 _If you are part of a Ring, please indicate that you will be attending / would like a long working session (3 - 4 hours, you organize sessions and discussions inside of that)._
 
-- Ring 1
-- Add Your Ring
+- Security
+- Wallet
+- Education
 
 ## Participants & Unconference Topics
 
