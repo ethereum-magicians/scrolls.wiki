@@ -71,6 +71,7 @@
    - [Julien Niset](https://github.com/juniset) of [Argent](http://www.argent.im)
    - [Wing Liu](https://github.com/wingliudata) of [IBM-Blockchain](https://github.com/IBM-Blockchain)
    - [Asoul Yang](https://github.com/asoul) of [Mithril](https://github.com/mithio)
+   - [Wilson Huang](https://github.com/huangji) of [Mithril](https://github.com/mithio)
 
 - potential
    - [Pavol Rusnak](https://github.com/prusnak) of [TREZOR](https://trezor.io)
