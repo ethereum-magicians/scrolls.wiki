@@ -52,6 +52,22 @@ _If you are part of a Ring, please indicate that you will be attending / would l
 ## Participants & Unconference Topics
 
 - Pet3rpan from @Tenzorum
-- Add yourself...
+- Adeola Ogunwole
 
 _Please feel free to publicly add yourself as a participant, and the Rings, EIPs, and topics that you're interested in. To try and do some work ahead of time, if there is an Unconference Session you would like to convene, please also add the title / brief description._
+
+***
+
+Adding the discussion from the Forum on proposed Agenda topics here:
+
+## Sunday 28 October
+
+* Status Hackathon with overlap for EIP and FEM related technical work
+* Proposed FEM member discussion on EIP0 and governance structure for project management of EIP process - see current thread https://ethereum-magicians.org/t/eip0-ethereum-project-management-governance/634
+
+## Monday 29 October
+
+* Review FEM Core Values/Mission with all attendees 
+* Lightning Talks: Similar framework as Council of Berlin, 10 - 15 min presentations on related technical topics
+* FEM Event Schedule: Planning for future FEM in person or virtual meetings and how to distribute them across geographies for equitable magician attendance
+* Ring formation and breakout sessions: Established rings and proposed rings can meet to discuss and work on current EIPs. Goal will be prioritization and coordination around each rings focus EIPs as well as planned next steps. This would NOT encompass any planned presentation or "findings" post breakout session. @ChainSafe has already started a great document for ring formation and attendance. Please fill in details for any rings that have currently formed and need to be formed and if you would like to be a part of these rings: https://ethereum-magicians.org/t/pre-council-call-for-rings/1289
