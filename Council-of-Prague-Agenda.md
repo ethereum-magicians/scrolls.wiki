@@ -7,7 +7,7 @@ Please see the following links
 
 ## Donations & Sponsorship
 
-Donations are always welcome via the [donations page](https://donations.ethereum-magicians.org). We recommend the equivalent of $50USD per participant to help cover food costs, but any amount is welcome.
+Donations are always welcome via the [donations page](https://donations.ethereum-magicians.org). We recommend the equivalent of $25USD per participant per day to help cover food costs, but any amount is welcome.
 
 We currently have the various costs and sponsorship opportunities listed below. If you are interested in sponsoring, please [message the Operations Ring](https://ethereum-magicians.org/groups/operations-ring).
 
