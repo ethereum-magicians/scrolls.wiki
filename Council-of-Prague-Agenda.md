@@ -55,6 +55,7 @@ _If you are part of a Ring, please indicate that you will be attending / would l
 - Pet3rpan from @Tenzorum
 - Adeola Ogunwole
 - EIP 1400 (Securities Tokens) by Polymath team
+- Caspar Schwarz-Schilling
 
 _Please feel free to publicly add yourself as a participant, and the Rings, EIPs, and topics that you're interested in. To try and do some work ahead of time, if there is an Unconference Session you would like to convene, please also add the title / brief description._
 
