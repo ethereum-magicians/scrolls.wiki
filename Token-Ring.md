@@ -54,6 +54,7 @@
 * Pablo Ruiz (Polymath) [@pabloruiz55](https://twitter.com/pabloruiz55)
 * Philippe Castonguay (Horizon Games) [@PhABC](https://twitter.com/PhABCD)
 * Jacques Dafflon (ERC777) [@jacquesdafflon](https://twitter.com/jacquesdafflon)
+* Jeff Huang (DaicoStarter)
 ## Desired
 
 * Anyone working on token standards
