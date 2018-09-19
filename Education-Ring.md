@@ -17,6 +17,7 @@ A goal of this ring would be to provide any necessary EIPs on Educational govern
 
 # Online discussion links
 * [Forum Notes from Education Session at Council of Berlin](https://ethereum-magicians.org/t/education-session-outtakes-list-of-resources/724)
+* [Ring Formation](https://ethereum-magicians.org/t/forming-a-ring-education/1389)
 
 # Participants 
 ## Current (list from Council of Prague Attendees)
