@@ -7,8 +7,8 @@ The three main directives will be to help with:
 
 A goal of this ring would be to provide any necessary EIPs on Educational governance as well as overall direction for how to share knowledge and provide a better path towards technical  depth of knowledge of Ethereum.
 
-Lead(s)
-* Lead: [Adeola Ogunwole](https://github.com/aogunwole?tab=repositories)
+### Lead(s)
+*[Adeola Ogunwole](https://github.com/aogunwole?tab=repositories)
 
 # Problem Statements
 
