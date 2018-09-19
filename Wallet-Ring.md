@@ -72,7 +72,7 @@
    - [Wing Liu](https://github.com/wingliudata) of [IBM-Blockchain](https://github.com/IBM-Blockchain)
    - [Asoul Yang](https://github.com/asoul) of [Mithril](https://github.com/mithio)
    - [Wilson Huang](https://github.com/huangji) of [Mithril](https://github.com/mithio)
-   - [Jeff Huang}(https://github.com/jeffishjeff) of [DaicoStarter](https://github.com/daicostarter)
+   - [Jeff Huang](https://github.com/jeffishjeff) of [DaicoStarter](https://github.com/daicostarter)
 
 - potential
    - [Pavol Rusnak](https://github.com/prusnak) of [TREZOR](https://trezor.io)
