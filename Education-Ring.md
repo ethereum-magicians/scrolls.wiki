@@ -7,6 +7,9 @@ The three main directives will be to help with:
 
 A goal of this ring would be to provide any necessary EIPs on Educational governance as well as overall direction for how to share knowledge and provide a better path towards technical  depth of knowledge of Ethereum.
 
+Lead(s)
+* Lead: [Adeola Ogunwole](https://github.com/aogunwole?tab=repositories)
+
 # Problem Statements
 
 * There currently isn't a good knowledge repository that provides a holistic perspective on Ethereum development (EF website is OK, but few people use this a resource to understand what Ethereum is and how to actually develop on it). How can we help define what is needed for this repository and build it?  
@@ -21,7 +24,6 @@ A goal of this ring would be to provide any necessary EIPs on Educational govern
 
 # Participants 
 ## Current (list from Council of Prague Attendees)
-* Lead: Adeola Ogunwole
 * Stu Peters
 * Peter Mauric
 * Bryant Eisenbach
