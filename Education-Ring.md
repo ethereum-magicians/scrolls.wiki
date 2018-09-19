@@ -21,6 +21,7 @@ A goal of this ring would be to provide any necessary EIPs on Educational govern
 
 # Participants 
 ## Current (list from Council of Prague Attendees)
+* Lead: Adeola Ogunwole
 * Stu Peters
 * Peter Mauric
 * Bryant Eisenbach
