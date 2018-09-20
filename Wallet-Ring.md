@@ -73,7 +73,7 @@
    - [Asoul Yang](https://github.com/asoul) of [Mithril](https://github.com/mithio)
    - [Wilson Huang](https://github.com/huangji) of [Mithril](https://github.com/mithio)
    - [Jeff Huang](https://github.com/jeffishjeff) of [DaicoStarter](https://github.com/daicostarter)
-
+   - [skywinder](https://github.com/skywinder) and [BaldyAsh](https://github.com/BaldyAsh) of [DiveLane](https://github.com/matterinc/DiveLane) and [web3swift](https://github.com/matterinc/DiveLane)
 - potential
    - [Pavol Rusnak](https://github.com/prusnak) of [TREZOR](https://trezor.io)
    - [Richard Burton](https://twitter.com/ricburton) of [BalanceIO](https://balance.io)
