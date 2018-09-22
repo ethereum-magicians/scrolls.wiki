@@ -31,6 +31,7 @@ A goal of this ring would be to provide any necessary EIPs on Educational govern
 * Simona Pop
 * Camilo Soto
 * BokkyPooBah
+* Pet3rpan
 
 ## Desired
 * Anyone working in community education/documentation
