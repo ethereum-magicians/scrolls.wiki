@@ -2,11 +2,20 @@ _Anyone is welcome to organize a Ring or regional meeting. See the [Events Playb
 
 # Upcoming
 
-## Council of Prague
+## Council of Prague - Oct 29th, 2018 - Prague, Czech Republic
 
 * Oct 29th, before DevCon4
 * Immediately following EIPs & Interoperability as part of [Status Hackathon](https://hackathon.status.im)
+* [Website](https://ethereumevents.global/events/2018-council-of-prague/)
+* [Registration](https://www.picatic.com/ethmagicians-prague-2018)
 * [Agenda](Council-of-Prague-Agenda)
+
+### Council of Prague Updates, Coverage, and More
+
+* Sept 25, 2018: [Donations & Sponsorship Email](https://hackmd.io/7d6VI0riQlCUwbIADCxmiQ?view) (sent via registration system)
+
+## FOSDEM 2019 - Feb 2 & 3rd, 2019 - Brussels, Belgium
+* Proposal sent for a dev room, [discussion in the forum](https://ethereum-magicians.org/t/ethereum-participation-at-fosdem-february-2-3-2019/1417)
 
 # Past
 
