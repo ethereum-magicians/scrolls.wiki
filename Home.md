@@ -8,9 +8,13 @@ The [projects](https://github.com/ethereum-magicians/scrolls/projects) can be us
 
 # Communication channels
 
+- [ethereum-magicians.org](https://ethereum-magicians.org) - discourse forum
+- [github.com/ethereum-magicians](https://github.com/ethereum-magicians/scrolls/wiki) - github wiki
+- [medium.com/ethereum](https://medium.com/ethereum-magicians) - medium publication 
+- [#ethmagicians:matrix.org](https://matrix.to/#/!FgYueXPEIqdksnqTpz:matrix.org) - riot chat
 - [gitter.im/ethereum-magicians](https://gitter.im/ethereum-magicians) - gitter chat
-- [ethereum-magicians.org](https://ethereum-magicians.org) - Discourse forum
-- [viewly/ethereum-magicians](https://view.ly/c/2e49c34e9de9bfa2) - video channel on Viewly
+- [view.ly/ethereum-magicians](https://view.ly/c/2e49c34e9de9bfa2) - video channel on Viewly
+
 
 # Rings
 
