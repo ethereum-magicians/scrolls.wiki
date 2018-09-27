@@ -10,13 +10,13 @@ The [projects](https://github.com/ethereum-magicians/scrolls/projects) can be us
 
 We are a community-wide effort. All are welcome to participate!
 
-**Our Goal**: To keep Ethereum The Best It Can Technically Be.
+**Goal**: To keep Ethereum The Best It Can Technically Be.
 
-**Our Mission**: To Nurture Community Consensus on the technical direction and specification of Ethereum.
+**Mission**: To Nurture Community Consensus on the technical direction and specification of Ethereum.
 
-**Our Work**: To produce high-quality Ethereum Improvement Proposals (EIPs), accepted by a consensus of the Community.
+**Work**: To produce high-quality Ethereum Improvement Proposals (EIPs), accepted by a consensus of the Community.
 
-**Our Principles**:
+**Principles**:
 - Open Process
 - Individual Participation
 - Technical Responsibility
