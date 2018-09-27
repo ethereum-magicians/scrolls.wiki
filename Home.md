@@ -8,6 +8,8 @@ The [projects](https://github.com/ethereum-magicians/scrolls/projects) can be us
 
 # About the Ethereum Magicians
 
+We are a community-wide effort. All are welcome to participate!
+
 **Our Goal**: To keep Ethereum The Best It Can Technically Be.
 
 **Our Mission**: To Nurture Community Consensus on the technical direction and specification of Ethereum.
@@ -20,6 +22,8 @@ The [projects](https://github.com/ethereum-magicians/scrolls/projects) can be us
 - Technical Responsibility
 - Technical Competence
 - "Rough Consensus and Running Code"
+
+Learn more in the [Fellowship Principles & Practices](https://github.com/ethereum-magicians/scrolls/wiki/Principles-of-the-Fellowship)
 
 # Communication channels
 
