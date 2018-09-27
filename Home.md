@@ -6,6 +6,21 @@ The [issues](https://github.com/ethereum-magicians/scrolls/issues) are also used
 
 The [projects](https://github.com/ethereum-magicians/scrolls/projects) can be used for high level planning of events.
 
+# About the Ethereum Magicians
+
+**Our Goal**: To keep Ethereum The Best It Can Technically Be.
+
+**Our Mission**: To Nurture Community Consensus on the technical direction and specification of Ethereum.
+
+**Our Work**: To produce high-quality Ethereum Improvement Proposals (EIPs), accepted by a consensus of the Community.
+
+**Our Principles**:
+- Open Process
+- Individual Participation
+- Technical Responsibility
+- Technical Competence
+- "Rough Consensus and Running Code"
+
 # Communication channels
 
 - [ethereum-magicians.org](https://ethereum-magicians.org) - discourse forum
