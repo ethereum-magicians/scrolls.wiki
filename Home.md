@@ -6,7 +6,7 @@ The [issues](https://github.com/ethereum-magicians/scrolls/issues) are also used
 
 The [projects](https://github.com/ethereum-magicians/scrolls/projects) can be used for high level planning of events.
 
-# About the Ethereum Magicians
+# About Us
 
 We are a community-wide effort. All are welcome to participate!
 
