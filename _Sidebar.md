@@ -1,6 +1,6 @@
 - [Meetings](Meetings)
 - [Principles](Principles-of-the-Fellowship)
-
+- [Infrastructure](Infrastructure)
 Elsewhere:
 
 - [Forum](https://ethereum-magicians.org)
