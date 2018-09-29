@@ -14,6 +14,14 @@ Registered by jpitts.
 
 Setup / hosting by jpitts.
 
+## Medium Publication
+
+Current editors: mp, pet3rpan
+
+## Riot Chat
+
+Admins: boris, jpitts
+
 ## Donations
 
 Collect donations for running meetings and infrastructure expenses https://donations.ethereum-magicians.org
