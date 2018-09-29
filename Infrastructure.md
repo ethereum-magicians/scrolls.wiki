@@ -4,7 +4,7 @@ This documents the infrastructure owned / maintained by EthMagicians.
 
 Those who choose to list profiles publicly: [ethereum-magicians/people](https://github.com/orgs/ethereum-magicians/people)
 
-Owners: jpitts, ligi
+current owners: jpitts, ligi
 
 ## Domain Name
 
@@ -20,7 +20,7 @@ Current editors: mp, pet3rpan
 
 ## Riot Chat
 
-Admins: boris, jpitts
+Current admins: boris, jpitts
 
 ## Donations
 
