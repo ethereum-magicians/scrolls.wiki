@@ -22,17 +22,34 @@ A goal of this ring would be to provide any necessary EIPs on Educational govern
 * [Forum Notes from Education Session at Council of Berlin](https://ethereum-magicians.org/t/education-session-outtakes-list-of-resources/724)
 * [Ring Formation](https://ethereum-magicians.org/t/forming-a-ring-education/1389)
 * [Educational Resources Repository](https://github.com/ethereum-magicians/scrolls/wiki/Educational-Resources-Repository)
+* [Ethereum Non Technical Shit to Do List created by @pet3rpan](https://docs.google.com/spreadsheets/d/1S_rURiiHiamtLNHaeMVe2MFvKofKNpp9S01xrfLAZLM/edit#gid=0)
 
 # Participants 
 ## Current (list from Council of Prague Attendees)
+* Adeola Ogunwole
 * Stu Peters
 * Peter Mauric
-* Bryant Eisenbach
+* Bryant Eisenbach (DappDevs)
 * Maria Paula Fernandez
 * Simona Pop
 * Camilo Soto
-* BokkyPooBah
-* Pet3rpan
+* wimel
+* Pedro Gomes
+* James Beck
+* Kendall Cole
+* BokkyPooBah, BokkyPooBah’s Ethereum Workshop
+* James Zaki
+* Adrian Guerrera
+* Pablo Ruiz
+* Ghilia Weldesselasie
+* Minette Mangahas
+* Chris Cates (hello@chriscates.ca)
+* Alex Stokes
+* Jakub Wojciechowski Warsaw Contracts Code Club
+* Chjango Unchained (Sidechain & Cross-chain Interoperability)
+* Chelsea Palmer
+* Dave Appleton
+* Andreas Wallendahl (Kauri)
 
 ## Desired
 * Anyone working in community education/documentation
