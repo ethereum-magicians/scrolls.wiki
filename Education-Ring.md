@@ -50,6 +50,7 @@ A goal of this ring would be to provide any necessary EIPs on Educational govern
 * Chelsea Palmer
 * Dave Appleton
 * Andreas Wallendahl (Kauri)
+* Aditi Sriram (ConsenSys Academy)
 
 ## Desired
 * Anyone working in community education/documentation
