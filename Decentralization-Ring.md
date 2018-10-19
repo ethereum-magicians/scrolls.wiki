@@ -1,4 +1,4 @@
-## Decentralization Ring
+## Decentralization Ring (dRing)
 
 ### Ring Description
 
