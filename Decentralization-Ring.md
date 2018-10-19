@@ -24,6 +24,7 @@ Some suggested research topics that the ring may discuss and research include:
 
 * [Ring Formation](https://ethereum-magicians.org/t/forming-a-ring-decentralization/1516) on FEM
 * [Ring Information](https://hackmd.io/Sf7WMZFDTea2rZbBYSqaHA) on HackMD
+* [Chat](https://gitter.im/0dRing/Lobby) on Gitter
 
 ### Membership Configuration Rules
 
@@ -33,6 +34,7 @@ As a member, you will be encouraged to participate and/or be present in online d
 
 * Chelsea Palmer (@[chiselinc](https://github.com/chiselinc))
 * Michael Hahn (@[blurpesec](https://github.com/hahnmichaelf))
+
 Please do not hesitate to add yourself to the list [here](https://hackmd.io/Sf7WMZFDTea2rZbBYSqaHA?both#Participants).
 
 ### Relevant EIPs
