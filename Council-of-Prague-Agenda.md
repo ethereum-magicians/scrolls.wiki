@@ -56,6 +56,7 @@ _If you are part of a Ring, please indicate that you will be attending / would l
 - Adeola Ogunwole
 - EIP 1400 (Securities Tokens) by Polymath team
 - Caspar Schwarz-Schilling
+- Ronan Sandford (@wighawag) discussing 3 proposals for a better web3 UX, see [here](https://medium.com/@wighawag/3-proposals-for-making-web3-a-better-experience-974f97765700) (UX ring or Wallet ring)
 
 _Please feel free to publicly add yourself as a participant, and the Rings, EIPs, and topics that you're interested in. To try and do some work ahead of time, if there is an Unconference Session you would like to convene, please also add the title / brief description._
 
