@@ -47,3 +47,4 @@ Rings are what we call Working Groups in our community. Read [How to Form a Ring
 - Fund Recovery Ring – research and develop technical frameworks for the recovery of stuck funds
 - Funders Ring - building methods to most effectively provide resources to the ecosystem
 - [Education Ring](https://github.com/ethereum-magicians/scrolls/wiki/Education-Ring) - knowledge management and educational initiatives to support the ecosystem 
+- [Decentralization Ring](https://github.com/ethereum-magicians/scrolls/wiki/Decentralization-Ring) - an initiative to collect fellow researchers, hobbyists, advocates, and writers interested in the field of decentralized systems to collaborate on common goals.
