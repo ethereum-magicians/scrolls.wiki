@@ -6,6 +6,7 @@ _Anyone is welcome to organize a Ring or regional meeting. See the [Events Playb
 
 * Oct 29th, before DevCon4
 * Immediately following EIPs & Interoperability as part of [Status Hackathon](https://hackathon.status.im)
+* Join us Oct 28th starting at noon to catch the Status Hackathon finalists, plus a [2 hour Eth Roadmap / ETH2 Updates](https://hackmd.io/DaJhrasLQteUk3IwX5bQAg#14-Ethereum-Roadmap---Sunday-Oct-28th-2-hour-discussion-1300)
 * [Website](https://ethereumevents.global/events/2018-council-of-prague/)
 * [Registration](https://www.picatic.com/ethmagicians-prague-2018)
 * [Agenda](Council-of-Prague-Agenda)
