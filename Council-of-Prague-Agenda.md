@@ -7,34 +7,31 @@ Please see the following links
 
 ## Agenda
 
-_Please feel free to publicly add yourself as a participant, and the Rings, EIPs, and topics that you're interested in. To try and do some work ahead of time, if there is an Unconference Session you would like to convene, please also add the title / brief description._
-
-Moving from [Google Sheet](https://docs.google.com/spreadsheets/d/1xD27SWjoCl7zaxSG6TMRS3MyCR4xuM-_xkeYI_Vvjjg/edit#gid=482775965)
-
-|Start|End|Length|Session|Lead|Comments|
-|---|---|---|---|---|---|
-|0900|0930|30min|Breakfast|   |Arrive by 9, fill in name tags|  
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-
-Ronan Sandford (@wighawag) discussing 3 proposals for a better web3 UX, see [here](https://medium.com/@wighawag/3-proposals-for-making-web3-a-better-experience-974f97765700) (UX ring or Wallet ring)
-
-***
-
-Adding the discussion from the Forum on proposed Agenda topics here:
-
-## Friday 26 October, Saturday 27th October
-
-* EIPs & Interoperability -- join the Status 
-
 ## Sunday 28 October
 
-* Status Hackathon final presentations
-* Join us starting at 12noon
-* ETH2 Roadmap & Facilitated Discussion
+* Early registration from 11:30am
+* [ETH2 / Ethereum Roadmap](https://hackmd.io/DaJhrasLQteUk3IwX5bQAg?view#14-Ethereum-Roadmap---Sunday-Oct-28th-2-hour-discussion-1300) 1pm - 3pm
+* [Status Hackathon](https://hackathon.status.im) final presentations
 
 ## Monday 29 October
 
+We are at capacity! You **must** complete early check in on Sunday or check in by 10:30am on Monday.
+
+Live Agenda & Session Tracks are in the  [Google Sheet](https://docs.google.com/spreadsheets/d/1xD27SWjoCl7zaxSG6TMRS3MyCR4xuM-_xkeYI_Vvjjg/edit#gid=482775965)
+
+|Start|End|Length|Session|Lead|Comments|
+|---|---|---|---|---|---|
+|0900|0930|30min|BREAKFAST| -  |Arrive by 9 for registration, fill in name tags|  
+|0930|1015|45min|Introduction, FEM Mission & Values| Jamie, Greg  | -  |
+|1015|11am|45min|Ring Example - Security|Bryant|Learn about how a ring tackles discussions|
+|1100|1230||90min|Session 1|Ring Makers|See Session Grid for Topics & Rooms|
+|1230|1330||60min|LUNCH|-|Lounge|
+|1330|1500||90min|Session 2|Ring Makers|See Session Grid for Topics & Rooms|
+|1500|1530||30min|BREAK|-|-|
+|1530|1700||90min|Session 3|Ring Makers|See Session Grid for Topics & Rooms|
+|1700|1900||120min|Ring Reporting, Closing Session|All|Convene to share session outcomes, next steps, & council closing|
+
+***
 
 ## Donations & Sponsorship
 
