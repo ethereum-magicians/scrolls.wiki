@@ -23,13 +23,13 @@ Live Agenda & Session Tracks are in the  [Google Sheet](https://docs.google.com/
 |---|---|---|---|---|---|
 |0900|0930|30min|BREAKFAST| -  |Arrive by 9 for registration, fill in name tags|  
 |0930|1015|45min|Introduction, FEM Mission & Values| Jamie, Greg  | -  |
-|1015|11am|45min|Ring Example - Security|Bryant|Learn about how a ring tackles discussions|
-|1100|1230||90min|Session 1|Ring Makers|See Session Grid for Topics & Rooms|
-|1230|1330||60min|LUNCH|-|Lounge|
-|1330|1500||90min|Session 2|Ring Makers|See Session Grid for Topics & Rooms|
-|1500|1530||30min|BREAK|-|-|
-|1530|1700||90min|Session 3|Ring Makers|See Session Grid for Topics & Rooms|
-|1700|1900||120min|Ring Reporting, Closing Session|All|Convene to share session outcomes, next steps, & council closing|
+|1015|1100|45min|Ring Example - Security|Bryant|Learn about how a ring tackles discussions|
+|1100|1230|90min|Session 1|Ring Makers|See Session Grid for Topics & Rooms|
+|1230|1330|60min|LUNCH|-|Lounge|
+|1330|1500|90min|Session 2|Ring Makers|See Session Grid for Topics & Rooms|
+|1500|1530|30min|BREAK|-|-|
+|1530|1700|90min|Session 3|Ring Makers|See Session Grid for Topics & Rooms|
+|1700|1900|120min|Ring Reporting, Closing Session|All|Convene to share session outcomes, next steps, & council closing|
 
 ***
 
