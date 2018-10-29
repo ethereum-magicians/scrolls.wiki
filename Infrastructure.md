@@ -28,3 +28,13 @@ Collect donations for running meetings and infrastructure expenses https://donat
 - forked from Giveth leaderboard, repo is [ethereum-magicians/donation-leaderboard](https://github.com/ethereum-magicians/donation-leaderboard)
 - hosted on Netlify. Netlify account owned by bmann, jpitts is admin.
 - wallet is a multisig owned by jpitts, bmann has second signature
+
+## Twitter
+
+@EthMagicians
+
+Jamie created. Through Tweetdeck, pet3r & bmann have Tweet access. 
+
+## Medium
+
+MP created publication 
