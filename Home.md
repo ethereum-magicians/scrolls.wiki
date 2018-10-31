@@ -38,7 +38,7 @@ Learn more in the [Fellowship Principles & Practices](https://github.com/ethereu
 
 Rings are what we call Working Groups in our community. Read [How to Form a Ring](HOWTO-Form-A-Ring) but the short version is, create a new page modeled after the [Ring Charter Template](https://github.com/ethereum-magicians/scrolls/wiki/Ring-Charter-Template).
 
-- [Wallet Ring](Wallet-Ring) – improve interoperability and wider UX
+- [Wallet Ring](Wallet-Ring) – Make wallets more useful, interoperable, user friendly, private, decentralized, safe and accessible.
 - [Token ring](Token-Ring) - coordinate token standards
 - Security Ring – improve smart contract and dapp security 
 - [EthSignals Ring](EthSignals-Ring) – research and identify relevant signals, develop resources to consolidate signals and news in a trusted community forum, develop EIP(s) to integrate signalling with the technical governance process + Core Devs decision making.
