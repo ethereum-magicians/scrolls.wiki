@@ -1,6 +1,5 @@
-# Purpose
-- Increase wallet interoperability (e.g. by agreeing on standards)
-- Improve general UX (e.g. by agreeing on design languages and patterns)
+# Mission
+-  Make wallets more useful, interoperable, user friendly, private, decentralized, safe and accessible.
 
 # Relevant EIPs
 
