@@ -2,17 +2,13 @@
 
 ### Ring Name
 
-### Type
-- [ ] Field
-- [ ] Working Group
+### Ring Description
 
-### Lead/s
+### Contact Person
 
 ### Magician's Forum URL / Online Discussion Links
 
 ### Membership Configuration Rules
-
-### Ring Description
 
 ### Relevant EIPs
 
