@@ -1,7 +1,7 @@
 # Ring Charter
 
 ### Ring Description
-tbd
+* Coordinate Ethereum providers, so that the web3 doesn't break
 
 ### Contact Person
 
