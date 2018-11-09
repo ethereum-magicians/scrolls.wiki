@@ -1,7 +1,7 @@
 # Ring Charter
 
 ### Ring Description
-* Coordinate Ethereum providers, so that the web3 doesn't break
+* Coordinate Ethereum providers for a working web3
 
 ### Contact Person
 
