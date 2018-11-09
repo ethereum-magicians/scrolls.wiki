@@ -43,8 +43,4 @@ Potential
 * [Peter Jihoon Kim](https://twitter.com/petejkim) of toshi and [CipherBrowser](https://twitter.com/CipherBrowser) 
 * Opera Crypto
 
-<hr />
-
-_Read [How to Form a Ring](HOWTO-Form-A-Ring) for the extended version_
-
 
