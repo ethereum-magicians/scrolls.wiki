@@ -1,6 +1,6 @@
-# Ring Charter
+# Provider Ring Charter
 
-### Ring Description
+### Provider Ring Description
 * Coordinate Ethereum providers for a working web3
 
 ### Contact Person
