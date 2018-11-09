@@ -42,7 +42,7 @@ Rings are what we call Working Groups in our community. Read [How to Form a Ring
   - [Mobile Wallet Ring](Mobile-Wallet-Ring)
   - [Hardware Wallet Ring](Hardware-Wallet-Ring)
   - [Desktop Wallet Ring](Desktop-Wallet-Ring)
-- [Provider Ring](Provider Ring) - coordinate Ethereum providers for a working web3
+- [Provider Ring](Provider-Ring) - coordinate Ethereum providers for a working web3
 - [Token ring](Token-Ring) - coordinate token standards
 - Security Ring – improve smart contract and dapp security 
 - [EthSignals Ring](EthSignals-Ring) – research and identify relevant signals, develop resources to consolidate signals and news in a trusted community forum, develop EIP(s) to integrate signalling with the technical governance process + Core Devs decision making.
