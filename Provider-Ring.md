@@ -33,6 +33,7 @@ Confirmed (_just means these people said they want to join - everyone can join_)
 * [Samuel](https://twitter.com/furter_samuel/) of [web3.js](https://github.com/ethereum/web3.js/)
 * [Richard](https://twitter.com/ricmoo) of (https://github.com/ethers-io/ethers.js/)
 * [Richard Meissner](https://github.com/rmeissner) of (https://github.com/gnosis/safe-browser-extension/)
+* [Germán Martínez](https://github.com/germartinez) of (https://github.com/gnosis/safe-browser-extension/)
 
 Potential
 
