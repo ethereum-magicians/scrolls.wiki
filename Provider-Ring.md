@@ -32,7 +32,7 @@ Confirmed (_just means these people said they want to join - everyone can join_)
 * [Kai](https://github.com/kaichen), [Ben He](https://twitter.com/beenhero) and [Philipp Seifert](https://twitter.com/Philiff) of [imToken](https://token.im)
 * [Samuel](https://twitter.com/furter_samuel/) of [web3.js](https://github.com/ethereum/web3.js/)
 * [Richard](https://twitter.com/ricmoo) of (https://github.com/ethers-io/ethers.js/)
-* [Richard Meissner](https://github.com/rmeissner) and [Germán Martínez](https://github.com/germartinez) of (https://github.com/gnosis/safe-browser-extension/)
+* [Richard Meissner](https://github.com/rmeissner) and [Germán Martínez](https://github.com/germartinez) of the [Gnosis Safe](https://github.com/gnosis/safe-browser-extension/)
 
 Potential
 
