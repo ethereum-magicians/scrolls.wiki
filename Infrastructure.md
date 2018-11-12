@@ -1,4 +1,4 @@
-This documents the infrastructure owned / maintained by EthMagicians.
+This documents the infrastructure owned / maintained for EthMagicians by individuals.
 
 ## Github Organization
 
@@ -16,6 +16,9 @@ Setup / hosting by jpitts.
 
 ## Medium Publication
 
+https://medium.com/ethereum-magicians
+
+Owned by: mp
 Current editors: mp, pet3rpan
 
 ## Riot Chat
@@ -34,7 +37,3 @@ Collect donations for running meetings and infrastructure expenses https://donat
 @EthMagicians
 
 Jamie created. Through Tweetdeck, pet3r & bmann have Tweet access. 
-
-## Medium
-
-MP created publication 
