@@ -23,7 +23,7 @@ A catalogue of existing efforts to better cater in-browser and mobile wallets:
 
 ### Magician's Forum URL / Online Discussion Links
 
-TBD
+https://ethereum-magicians.org/t/forming-a-ring-constrained-resource-clients/1944
 
 ### Membership Configuration Rules
 
