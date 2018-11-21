@@ -38,11 +38,11 @@ Allow users to join, leave and invite. Visible and open to everyone.
 - [Andrey Petrov](https://shazow.net/) of [Vipnode](https://vipnode.org)
 - [ligi](https://ligi.de/) of [WallETH](https://walleth.org/)
 - E.G. Galano, Ryan Schneider, Eric Tu of [Infura](https://infura.io/)
+- Igor Mandrigin of [Status](https://status.im/)
+- [Dmitriy Ryajov](https://github.com/dryajov) of [MetaMask/Mustekala](https://github.com/MetaMask/mustekala)
 
 **Potential:**
 
 - Incubed team members?
-- Status-IM team members?
-- MetaMask team members?
 - go-ethereum team members?
 - parity team members?
