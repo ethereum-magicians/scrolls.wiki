@@ -28,7 +28,7 @@ Confirmed (_just means these people said they want to join - everyone can join_)
 
 * [Marc Garreau](https://ethereum-magicians.org/u/marcgarreau/summary), Ryan of [Mist](https://github.com/ethereum/mist)
 * [Paul](https://ethereum-magicians.org/u/bitpshr), [Bobby](https://github.com/bdresser) of [Metamask](https://metamask.io)
-* [Julien](https://github.com/jeluard), [Andrey](https://github.com/flexsurfer) of [status](https://status.im)
+* [Julien](https://github.com/jeluard), [Andrey](https://github.com/flexsurfer), [Rachel](https://github.com/rachelhamlin) of [status](https://status.im)
 * [Kai](https://github.com/kaichen), [Ben He](https://twitter.com/beenhero) and [Philipp Seifert](https://twitter.com/Philiff) of [imToken](https://token.im)
 * [Samuel](https://twitter.com/furter_samuel/) of [web3.js](https://github.com/ethereum/web3.js/)
 * [Richard](https://twitter.com/ricmoo) of (https://github.com/ethers-io/ethers.js/)
