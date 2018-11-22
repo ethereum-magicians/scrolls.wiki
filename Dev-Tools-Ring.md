@@ -1,0 +1,25 @@
+Note: this is a place-holder for the Dev Tools Ring
+
+## Ring Description
+
+TBD
+
+## Contact Person
+
+Please message [Yann on Ethereum Magicians Forum](https://ethereum-magicians.org/u/yann300/)
+
+## Magician's Forum URL / Online Discussion Links
+
+[Dev Tools Ring Discussions](https://ethereum-magicians.org/c/working-groups/dev-tools-ring)
+
+## Membership Configuration Rules
+
+TBD
+
+## Relevant EIPs
+
+TBD
+
+## Founding Participants
+
+TBD
