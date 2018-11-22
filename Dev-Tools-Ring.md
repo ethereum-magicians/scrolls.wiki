@@ -6,7 +6,7 @@ TBD
 
 ## Contact Person
 
-Please message [Yann on Ethereum Magicians Forum](https://ethereum-magicians.org/u/yann300/)
+Please message [Yann on the Ethereum Magicians Forum](https://ethereum-magicians.org/u/yann300/)
 
 ## Magician's Forum URL / Online Discussion Links
 
