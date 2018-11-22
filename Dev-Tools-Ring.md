@@ -12,14 +12,14 @@ Please message [Yann on the Ethereum Magicians Forum](https://ethereum-magicians
 
 [Dev Tools Ring Discussions](https://ethereum-magicians.org/c/working-groups/dev-tools-ring)
 
-## Membership Configuration Rules
-
-TBD
-
 ## Relevant EIPs
 
 TBD
 
-## Founding Participants
+## Projects
 
-TBD
+Remix - https://github.com/ethereum/remix
+
+## Participants
+
+Yann from [Remix](https://github.com/ethereum/remix)
