@@ -48,6 +48,7 @@ Rings are what we call Working Groups in our community. Read [How to Form a Ring
 - [EthSignals Ring](EthSignals-Ring) – research and identify relevant signals, develop resources to consolidate signals and news in a trusted community forum, develop EIP(s) to integrate signalling with the technical governance process + Core Devs decision making.
 - [Operations Ring](Operations-Ring) - manage resources associated with the Magicians
 - [Ring of Ethereum Architects](Ring-of-Ethereum-Architects) - enable software architects to focus on interoperability and integrations into other projects
+- [Dev Tools Ring](Dev-Tools-Ring) – For coordination between teams building developer tools.
 - Fund Recovery Ring – research and develop technical frameworks for the recovery of stuck funds
 - Funders Ring - building methods to most effectively provide resources to the ecosystem
 - [Education Ring](https://github.com/ethereum-magicians/scrolls/wiki/Education-Ring) - knowledge management and educational initiatives to support the ecosystem 
