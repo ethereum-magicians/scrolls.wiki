@@ -41,6 +41,7 @@ Allow users to join, leave and invite. Visible and open to everyone.
 - Igor Mandrigin of [Status](https://status.im/)
 - [Dmitriy Ryajov](https://github.com/dryajov) of [MetaMask/Mustekala](https://github.com/MetaMask/mustekala)
 - [Elizabeth Binks](https://github.com/noot), [David Ansermino](https://github.com/ansermino) & [Aidan Hyman](https://github.com/chainsafe)  of [denode](https://github.com/chainsafesystems/denode)
+- [Zsolt Felföldi](https://github.com/zsfelfoldi) of [go-ethereum](https://github.com/ethereum/go-ethereum) (LES protocol)
 
 **Potential:**
 
