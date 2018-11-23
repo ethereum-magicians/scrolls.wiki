@@ -28,3 +28,5 @@ Remix [repository](https://github.com/ethereum/remix) - [dev channel](https://gi
 
 * Yann from [Remix](https://github.com/ethereum/remix)
 * Iuri from [Embark](https://github.com/embark-framework/embark)
+* Andreas from [YAKINDU](https://github.com/Yakindu/solidity-ide)
+* Florian from [YAKINDU](https://github.com/Yakindu/solidity-ide)
