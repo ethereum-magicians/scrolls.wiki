@@ -30,3 +30,4 @@ Remix [repository](https://github.com/ethereum/remix) - [dev channel](https://gi
 * Iuri from [Embark](https://github.com/embark-framework/embark)
 * Andreas from [YAKINDU](https://github.com/Yakindu/solidity-ide)
 * Florian from [YAKINDU](https://github.com/Yakindu/solidity-ide)
+* Loredana from [Pipeline/PipeOS](https://github.com/pipeos-one)
