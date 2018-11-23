@@ -2,7 +2,7 @@ Note: this is a place-holder for the Dev Tools Ring
 
 ## Ring Description
 
-Help finding standardization across project building dev tools.
+Finding standardization across project building dev tools.
 
 ## Contact Person
 
