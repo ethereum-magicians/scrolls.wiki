@@ -26,4 +26,5 @@ Remix [repository](https://github.com/ethereum/remix) - [dev channel](https://gi
 
 ## Participants
 
-Yann from [Remix](https://github.com/ethereum/remix)
+* Yann from [Remix](https://github.com/ethereum/remix)
+* Iuri from [Embark](https://github.com/embark-framework/embark)
