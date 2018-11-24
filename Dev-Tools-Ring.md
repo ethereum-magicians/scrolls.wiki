@@ -21,8 +21,12 @@ Please message [Yann on the Ethereum Magicians Forum](https://ethereum-magicians
 TBD
 
 ## Projects
-
-Remix [repository](https://github.com/ethereum/remix) - [dev channel](https://gitter.im/ethereum/remix-dev)
+#### Remix dev tools [[dev channel](https://gitter.im/ethereum/remix-dev)]
++ [`remix-analyzer`](https://github.com/ethereum/remix/remix-analyzer) Static analysis library for solidity.
++ [`remix-solidity`](https://github.com/ethereum/remix/remix-solidity) Solidity analysis and decoding library.
++ [`remix-lib`](https://github.com/ethereum/remix/remix-lib)
++ [`remix-debug`](https://github.com/ethereum/remix/tree/master/remix-debug) Debugger for Ethereum transactions.
++ [`remix-tests`](https://github.com/ethereum/remix/remix-tests) Unit testing module for Solidity.
 
 ## Participants
 
@@ -31,3 +35,4 @@ Remix [repository](https://github.com/ethereum/remix) - [dev channel](https://gi
 * Andreas from [YAKINDU](https://github.com/Yakindu/solidity-ide)
 * Florian from [YAKINDU](https://github.com/Yakindu/solidity-ide)
 * Loredana from [Pipeline/PipeOS](https://github.com/pipeos-one)
+* 0mkar from [Etheratom](https://github.com/0mkara/etheratom)
