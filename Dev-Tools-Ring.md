@@ -36,4 +36,4 @@ TBD
 * Florian from [YAKINDU](https://github.com/Yakindu/solidity-ide)
 * Loredana from [Pipeline/PipeOS](https://github.com/pipeos-one)
 * 0mkar from [Etheratom](https://github.com/0mkara/etheratom)
-* Juan Blanco [vscode-solidity](https://github.com/juanfranblanco/vscode-solidity)
+* Juan Blanco from [vscode-solidity](https://github.com/juanfranblanco/vscode-solidity)
