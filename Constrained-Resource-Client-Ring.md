@@ -35,6 +35,8 @@ Allow users to join, leave and invite. Visible and open to everyone.
 
 ### Founding Participants
 
+*(Anyone can join, founding participants are participants who have confirmed their participation.)*
+
 - [Andrey Petrov](https://shazow.net/) of [Vipnode](https://vipnode.org)
 - [ligi](https://ligi.de/) of [WallETH](https://walleth.org/)
 - E.G. Galano, Ryan Schneider, Eric Tu of [Infura](https://infura.io/)
@@ -44,8 +46,7 @@ Allow users to join, leave and invite. Visible and open to everyone.
 - [Zsolt Felföldi](https://github.com/zsfelfoldi) of [go-ethereum](https://github.com/ethereum/go-ethereum) (LES protocol)
 - [Christoph Jentzsch](https://slock.it/team.html) of Slock.it
 
-**Potential:**
+### Potential:
 
-- Incubed team members?
-- go-ethereum team members?
-- parity team members?
+- Parity team members?
+- Other wallet/node maintainers?
