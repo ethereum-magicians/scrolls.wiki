@@ -37,3 +37,4 @@ TBD
 * Loredana from [Pipeline/PipeOS](https://github.com/pipeos-one)
 * 0mkar from [Etheratom](https://github.com/0mkara/etheratom)
 * Juan Blanco from [vscode-solidity](https://github.com/juanfranblanco/vscode-solidity)
+* Alex from [Ethtective](https://www.ethtective.com/)
