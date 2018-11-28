@@ -39,3 +39,4 @@ TBD
 * Juan Blanco from [vscode-solidity](https://github.com/juanfranblanco/vscode-solidity)
 * Alex from [Ethtective](https://www.ethtective.com/)
 * Ryuya from [Vyper](https://github.com/ethereum/vyper)
+* Mike Seese from [Truffle Suite](https://github.com/trufflesuite)
