@@ -9,7 +9,7 @@
 
 ### Magician's Forum URL / Online Discussion Links
 
-tbd
+https://ethereum-magicians.org/c/working-groups/provider-ring
 
 ### Membership Configuration Rules
 
