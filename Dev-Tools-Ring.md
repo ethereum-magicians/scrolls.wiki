@@ -40,3 +40,4 @@ TBD
 * Alex from [Ethtective](https://www.ethtective.com/)
 * Ryuya from [Vyper](https://github.com/ethereum/vyper)
 * Mike Seese from [Truffle Suite](https://github.com/trufflesuite)
+* Raghav Dua from [Ethlint](https://github.com/duaraghav8/Ethlint) (formerly Solium)
