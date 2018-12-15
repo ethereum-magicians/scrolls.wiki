@@ -24,6 +24,10 @@ We are a community-wide effort. All are welcome to participate!
 
 Learn more in the [Fellowship Principles & Practices](https://github.com/ethereum-magicians/scrolls/wiki/Principles-of-the-Fellowship)
 
+# Are you new to this community?
+
+Check out our [New Member Guide](https://github.com/ethereum-magicians/scrolls/wiki/New-Member-Guide)!
+
 # Communication channels
 
 - [ethereum-magicians.org](https://ethereum-magicians.org) - discourse forum
