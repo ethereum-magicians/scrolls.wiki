@@ -20,7 +20,7 @@ Top level planning folder (this is a view only link)
 https://drive.google.com/drive/u/0/folders/1s4yqkN41DCow5jcG7KjhoZGxH_nIs5Y3
 
 Owner: bmann
-Editors: jpitts
+Editors: jpitts, mp
 
 Folders per council have additional editors. Please file an issue and assign to Boris if you need help.
 
