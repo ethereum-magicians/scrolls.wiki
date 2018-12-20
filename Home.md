@@ -58,3 +58,4 @@ Rings are what we call Working Groups in our community. Read [How to Form a Ring
 - [Education Ring](https://github.com/ethereum-magicians/scrolls/wiki/Education-Ring) - knowledge management and educational initiatives to support the ecosystem 
 - [Decentralization Ring](https://github.com/ethereum-magicians/scrolls/wiki/Decentralization-Ring) - an initiative to collect fellow researchers, hobbyists, advocates, and writers interested in the field of decentralized systems to collaborate on common goals.
 - [Constrained Resource Client Ring](https://github.com/ethereum-magicians/scrolls/wiki/Constrained-Resource-Client-Ring) - coordinate initiatives allowing client nodes to run in constrained resource environments (like mobile/browsers)
+- Product management ring
