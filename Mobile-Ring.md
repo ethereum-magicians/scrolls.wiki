@@ -1,0 +1,41 @@
+# Ring Charter
+
+### Ring Name
+Mobile Ring (acronym is MOBILE)
+
+### Type
+This ring is a field.
+
+### Ring Description
+Get native mobile dapps, mobile dapp browsers, and wallets working together well on mobile. Note: The Mobile Wallet Ring is a subring of this ring and the Wallet Ring.
+
+### Contact Person
+Paul Cowgill
+
+### Magician's Forum URL / Online Discussion Links
+https://ethereum-magicians.org/c/working-groups/
+
+### Membership Configuration Rules
+##### Access
+Allow users to join the group freely (Requires publicly visible group)
+All users to leave the group freely
+
+##### Visibility
+Everyone
+
+##### Posting
+Who can @mention this group?
+Everyone
+
+Who can message this group?
+Everyone
+
+### Relevant EIPs
+T.B.D.
+
+### Founding Participants
+Paul Cowgill
+
+<hr />
+
+
