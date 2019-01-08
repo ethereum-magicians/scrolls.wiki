@@ -36,7 +36,9 @@ Who can message this group? Everyone
 T.B.D.
 
 ### Founding Participants
-Paul Cowgill
+
+- Paul Cowgill
+- [ligi](https://ligi.de) of [WallETH](https://walleth.org)
 
 <hr />
 
