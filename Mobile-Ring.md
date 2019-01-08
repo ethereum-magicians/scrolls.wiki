@@ -16,19 +16,21 @@ Paul Cowgill
 https://ethereum-magicians.org/c/working-groups/
 
 ### Membership Configuration Rules
+
 ##### Access
+
 Allow users to join the group freely (Requires publicly visible group)
+
 All users to leave the group freely
 
 ##### Visibility
 Everyone
 
 ##### Posting
-Who can @mention this group?
-Everyone
 
-Who can message this group?
-Everyone
+Who can @mention this group? Everyone
+
+Who can message this group? Everyone
 
 ### Relevant EIPs
 T.B.D.
