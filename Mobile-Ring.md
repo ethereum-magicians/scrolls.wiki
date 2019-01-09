@@ -41,4 +41,5 @@ T.B.D.
 - [ligi](https://ligi.de) of [WallETH](https://walleth.org)
 - [Victor Zhang](https://twitter.com/Victor928) and James Sangalli of [AlphaWallet](https://alphawallet.com)
 <hr />
+- [Pedro Gomes](https://twitter.com/pedrouid) of [WalletConnect](https://walletconnect.org)
 
