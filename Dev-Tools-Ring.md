@@ -41,3 +41,4 @@ TBD
 * Ryuya from [Vyper](https://github.com/ethereum/vyper)
 * Mike Seese from [Truffle Suite](https://github.com/trufflesuite)
 * Raghav Dua from [Ethlint](https://github.com/duaraghav8/Ethlint) (formerly Solium)
+* [Paul Cowgill](https://twitter.com/paulcowgill) from [Tasit SDK](https://github.com/tasitlabs/tasitsdk)
