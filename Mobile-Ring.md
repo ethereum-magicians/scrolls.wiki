@@ -37,7 +37,7 @@ T.B.D.
 
 ### Founding Participants
 
-- Paul Cowgill
+- [Paul Cowgill](https://twitter.com/paulcowgill) of [Tasit](https://tasit.io)
 - [ligi](https://ligi.de) of [WallETH](https://walleth.org)
 - [Victor Zhang](https://twitter.com/Victor928) and James Sangalli of [AlphaWallet](https://alphawallet.com)
 - [Pedro Gomes](https://twitter.com/pedrouid) of [WalletConnect](https://walletconnect.org)
