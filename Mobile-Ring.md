@@ -13,7 +13,7 @@ Get native mobile dapps, mobile dapp browsers, and wallets working together well
 [Paul Cowgill](https://twitter.com/paulcowgill)
 
 ### Magician's Forum URL / Online Discussion Links
-https://ethereum-magicians.org/c/working-groups/mobile-ring
+[Mobile Ring discussions](https://ethereum-magicians.org/c/working-groups/mobile-ring)
 
 ### Membership Configuration Rules
 
