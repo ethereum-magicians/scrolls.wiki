@@ -10,7 +10,7 @@ This ring is a field.
 Get native mobile dapps, mobile dapp browsers, and wallets working together well on mobile. Note: The Mobile Wallet Ring is a subring of this ring and the Wallet Ring.
 
 ### Contact Person
-Paul Cowgill
+[Paul Cowgill](https://twitter.com/paulcowgill)
 
 ### Magician's Forum URL / Online Discussion Links
 https://ethereum-magicians.org/c/working-groups/
