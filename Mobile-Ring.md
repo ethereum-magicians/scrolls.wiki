@@ -44,6 +44,6 @@ T.B.D.
 - [Dr Washington Sanchez aka drwasho](https://twitter.com/drwasho) of [OpenBazaar](https://openbazaar.org) and [OB1](https://ob1.io)
 - [Igor Mandrigin](https://twitter.com/mandrigin) of [Status](https://status.im)
 - [Dmitry Bespalov](https://twitter.com/dnbespalov), [Tobias](https://twitter.com/tschubotz) of [Gnosis](https://safe.gnosis.io)
-- [Paul Bouchon](https://bitpshr.net), [Esteban Miño](https://github.com/estebanmino) and [Bruno Barbieri](https://twitter.com/brunobar79) from [MetaMask](https://metamask.io)
+- [Paul Bouchon](https://bitpshr.net), [Esteban Miño](https://github.com/estebanmino) and [Bruno Barbieri](https://twitter.com/brunobar79) of [MetaMask](https://metamask.io)
 <hr />
 
