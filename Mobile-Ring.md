@@ -43,6 +43,7 @@ T.B.D.
 - [Pedro Gomes](https://twitter.com/pedrouid) of [WalletConnect](https://walletconnect.org)
 - [Dr Washington Sanchez aka drwasho](https://twitter.com/drwasho) of [OpenBazaar](https://openbazaar.org) and [OB1](https://ob1.io)
 - [Igor Mandrigin](https://twitter.com/mandrigin) of [Status](https://status.im)
+- [Dmitry Bespalov](https://twitter.com/dnbespalov) of [Gnosis](https://safe.gnosis.io)
 
 <hr />
 
