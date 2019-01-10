@@ -57,3 +57,17 @@ Collect donations for running meetings and infrastructure expenses https://donat
 @EthMagicians
 
 Jamie created. Through Tweetdeck, pet3r & bmann have Tweet access. 
+
+## Pretix
+
+There is an organizer account on [Pretix](https://pretix.eu), an event / ticketing provider https://pretix.eu/ethmagicians. @bmann and @ligi are admins at the organization level.
+
+There is a Council of Paris 2019 team, @bmann and @markoprljic are admins for that event.
+
+## Open Collective
+*experimental*
+
+* Uses the Open Collective US Host organization, bmann & jpitts have access -https://opencollective.com/ethmagicians
+* Uses the Open Collective EU Host organization, bmann is owner https://opencollective.com/ethmagicians-eu
+
+Experimenting using these to be transparent about funds and expenses, and to act as Host Organization for Councils and other events. Can issue invoices and accept fiat funds, as well as re-imburse expenses.
