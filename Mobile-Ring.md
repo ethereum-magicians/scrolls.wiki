@@ -45,5 +45,6 @@ T.B.D.
 - [Igor Mandrigin](https://twitter.com/mandrigin) of [Status](https://status.im)
 - [Dmitry Bespalov](https://twitter.com/dnbespalov), [Tobias](https://twitter.com/tschubotz) of [Gnosis](https://safe.gnosis.io)
 - [Paul Bouchon](https://bitpshr.net), [Esteban Miño](https://github.com/estebanmino) and [Bruno Barbieri](https://twitter.com/brunobar79) of [MetaMask](https://metamask.io)
-<hr />
+- [Charles Hamel] of Opera (https://twitter.com/CharlesSWE)
+hr />
 
