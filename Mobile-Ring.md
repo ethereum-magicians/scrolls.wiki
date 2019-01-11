@@ -42,7 +42,7 @@ T.B.D.
 - [Victor Zhang](https://twitter.com/Victor928) and James Sangalli of [AlphaWallet](https://alphawallet.com)
 - [Pedro Gomes](https://twitter.com/pedrouid) of [WalletConnect](https://walletconnect.org)
 - [Dr Washington Sanchez aka drwasho](https://twitter.com/drwasho) of [OpenBazaar](https://openbazaar.org) and [OB1](https://ob1.io)
-- [Igor Mandrigin](https://twitter.com/mandrigin) of [Status](https://status.im)
+- [Igor Mandrigin](https://twitter.com/mandrigin), [Julien Eluard](https://twitter.com/jeluard) of [Status](https://status.im)
 - [Dmitry Bespalov](https://twitter.com/dnbespalov), [Tobias](https://twitter.com/tschubotz) of [Gnosis](https://safe.gnosis.io)
 - [Paul Bouchon](https://bitpshr.net), [Esteban Miño](https://github.com/estebanmino) and [Bruno Barbieri](https://twitter.com/brunobar79) of [MetaMask](https://metamask.io)
 - [Charles Hamel] of Opera (https://twitter.com/CharlesSWE)
