@@ -47,4 +47,5 @@ T.B.D.
 - [Paul Bouchon](https://bitpshr.net), [Esteban Miño](https://github.com/estebanmino) and [Bruno Barbieri](https://twitter.com/brunobar79) of [MetaMask](https://metamask.io)
 - [Charles Hamel] of Opera (https://twitter.com/CharlesSWE)
 hr />
+- [Michael O'Rourke](https://twitter.com/o_rourke), [Luis De Leon](https://twitter.com/luyzdeleon) of [Pocket Network](https://www.pokt.network/)
 
