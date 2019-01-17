@@ -48,4 +48,5 @@ T.B.D.
 - [Charles Hamel] of Opera (https://twitter.com/CharlesSWE)
 hr />
 - [Michael O'Rourke](https://twitter.com/o_rourke), [Luis De Leon](https://twitter.com/luyzdeleon) of [Pocket Network](https://www.pokt.network/)
+- [Benjamin Scholtz](https://twitter.com/BenScholtz) of [Linum Labs](https://linumlabs.com/)
 
