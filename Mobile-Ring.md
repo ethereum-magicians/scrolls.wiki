@@ -50,4 +50,4 @@ hr />
 - [Michael O'Rourke](https://twitter.com/o_rourke), [Luis De Leon](https://twitter.com/luyzdeleon) of [Pocket Network](https://www.pokt.network/)
 - [Benjamin Scholtz](https://twitter.com/BenScholtz) of [Linum Labs](https://linumlabs.com/)
 - [Patrick Gallagher](https://twitter.com/pi0neerpat) of [Terminal](https://www.terminal.co)
-
+- [Carsten Munk](https://twitter.com/stskeeps) of [Zippie](https://zippie.org)
