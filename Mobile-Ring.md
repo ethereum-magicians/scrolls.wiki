@@ -51,4 +51,4 @@ hr />
 - [Benjamin Scholtz](https://twitter.com/BenScholtz) of [Linum Labs](https://linumlabs.com/)
 - [Patrick Gallagher](https://twitter.com/pi0neerpat) of [Terminal](https://www.terminal.co)
 - [Carsten Munk](https://twitter.com/stskeeps) of [Zippie](https://zippie.org)
-- [Yasin Shuman](https://twitter.com/yasin0424) of [Zippie](https://cashey.app)
+- [Yasin Shuman](https://twitter.com/yasin0424) of [Cashey](https://cashey.app)
