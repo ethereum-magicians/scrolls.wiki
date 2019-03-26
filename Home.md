@@ -61,3 +61,4 @@ Rings are what we call Working Groups in our community. Read [How to Form a Ring
 - Product management ring
 - [Mobile Ring](Mobile-Ring)
   - [Mobile Wallet Ring](Mobile-Wallet-Ring)
+- [ETH2.0 Networking Ring](ETH2.0-Networking-Ring)
