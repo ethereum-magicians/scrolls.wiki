@@ -33,7 +33,7 @@ Confirmed (_just means these people said they want to join - everyone can join_)
 * [Samuel](https://twitter.com/furter_samuel/) of [web3.js](https://github.com/ethereum/web3.js/)
 * [Richard](https://twitter.com/ricmoo) of (https://github.com/ethers-io/ethers.js/)
 * [Richard Meissner](https://github.com/rmeissner) and [Germán Martínez](https://github.com/germartinez) of the [Gnosis Safe](https://github.com/gnosis/safe-browser-extension/)
-* [Ben Burns](https://github.com/benjamincburns), [David Murdoch](https://github.com/davidmurdoch), and [G. Nicholas D'Andrea](https://github.com/gnidan) of [Truffle](https://truffleframework.com).
+* [Adrian Li](https://github.com/adrianmcli), [Ben Burns](https://github.com/benjamincburns), [David Murdoch](https://github.com/davidmurdoch), and [G. Nicholas D'Andrea](https://github.com/gnidan) of [Truffle](https://truffleframework.com).
 
 Potential
 
