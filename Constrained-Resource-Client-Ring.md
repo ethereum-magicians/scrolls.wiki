@@ -45,7 +45,8 @@ Allow users to join, leave and invite. Visible and open to everyone.
 - [Elizabeth Binks](https://github.com/noot), [David Ansermino](https://github.com/ansermino) & [Aidan Hyman](https://github.com/chainsafe)  of [denode](https://github.com/chainsafesystems/denode)
 - [Zsolt Felföldi](https://github.com/zsfelfoldi) of [go-ethereum](https://github.com/ethereum/go-ethereum) (LES protocol)
 - [Christoph Jentzsch](https://slock.it/team.html) of Slock.it
-- [Dominic Letz](https://github.com/dominicletz) of [Diode/Exosite](htttps://diodechain.io)
+- [Dominic Letz](https://github.com/dominicletz) of [Diode/Exosite](https://diodechain.io)
+- [Julian Len](https://github.com/julianlen) and [Sebastian Sicardi](https://github.com/smcsicardi) of [RSK](https://www.rsk.co)
 
 ### Potential:
 
