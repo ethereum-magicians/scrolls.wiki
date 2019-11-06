@@ -6,6 +6,7 @@ Fellowship of Ethereum Magicians (FEM) was founded to solve the problem of offli
 FEM is a Fellowship of individuals with a common goal - Improve Ethereum. If you’re interested in the history of FEM, read [this article](https://medium.com/ethereum-magicians/fellowship-of-the-ethereum-magicians-8711d4d781a6) from [Pet3rpan](https://twitter.com/pet3rpan_). 
 
 ## The Community
+
 Ethereum Magicians is a community of individuals who are contributing to Ethereum. On Ethereum Magicians forum you can find Ethereum Researchers, Core Devs, Builders, dApp devs and You. 
 
 ## The Forum
@@ -22,6 +23,7 @@ Ethereum Magicians believe not only in building online community but in an offli
 Ring meetings - those are individually organised meetings usually happening after Council. Ring meetings are self-organised by ring leader where are concentrated discussions about a certain topic. 
 
 ## Operations Ring
+
 This ring is responsible for organising events - in-person meetings, moderating discussions and more. We are there to help out. You can imagine Operations Ring as a help desk. Currently, people who are in charge of the Operations Ring are @jpitts and @anettrolikova. 
 
 ## Our Ethos 
