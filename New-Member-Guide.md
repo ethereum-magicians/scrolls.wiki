@@ -5,7 +5,7 @@ This document is to guide you as you get started in the Ethereum Magicians forum
 Fellowship of Ethereum Magicians (FEM) was founded to solve the problem of offline and online coordination in Ethereum. We started an open forum with a focus on improving Ethereum without unwanted noise (that social media like Twitter and Reddit provides). 
 FEM is a Fellowship of individuals with a common goal - Improve Ethereum. If you’re interested in the history of FEM, read [this article](https://medium.com/ethereum-magicians/fellowship-of-the-ethereum-magicians-8711d4d781a6) from [Pet3rpan](https://twitter.com/pet3rpan_). 
 
-## The Community
+## The Community
 
 Ethereum Magicians is a community of individuals who are contributing to Ethereum. On Ethereum Magicians forum you can find Ethereum Researchers, Core Devs, Builders, dApp devs and You. 
 
