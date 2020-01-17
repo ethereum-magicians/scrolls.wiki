@@ -42,6 +42,7 @@ Check out our [New Member Guide](https://github.com/ethereum-magicians/scrolls/w
 
 Rings are what we call Working Groups in our community. Read [How to Form a Ring](HOWTO-Form-A-Ring) but the short version is, create a new page modeled after the [Ring Charter Template](https://github.com/ethereum-magicians/scrolls/wiki/Ring-Charter-Template).
 
+- [Identity Ring](Identity-Ring)
 - [Wallet Ring](Wallet-Ring) – Make wallets more useful, interoperable, user friendly, private, decentralized, safe and accessible.
   - [Mobile Wallet Ring](Mobile-Wallet-Ring)
   - [Hardware Wallet Ring](Hardware-Wallet-Ring)
