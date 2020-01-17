@@ -8,7 +8,8 @@ Human identity is a key requirement for quadratic voting/funding/etc and other p
 
 > by identity, I mean attempts to identify properties of the physical human being that controls a particular cryptographic key. A particular use case is the "unique human" problem, constructing a set of cryptographic keys that are each owned by a different person.
 > 
-> - Vitalik Buterin
+> Vitalik Buterin 
+> ([tweeting](https://twitter.com/VitalikButerin/status/1217973598901506048) about a disagreement among cyberpunks and RadXers about identity)
 
 # Resources and Readings
 
