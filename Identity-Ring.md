@@ -26,7 +26,7 @@ Human identity is a key requirement for quadratic voting/funding/etc and other p
 
 [ERC-725 v2](https://github.com/ethereum/EIPs/issues/725)
 
-**Significant implementations**
+## Significant implementations
 
 [uPort](https://www.uport.me/) - implements DID
 
