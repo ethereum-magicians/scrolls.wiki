@@ -18,6 +18,12 @@ Human identity is a key requirement for quadratic voting/funding/etc and other p
 
 [List of Ethereum Identity Specs, EIPs, implementations](https://decentralized-id.com/blockchain/ethereum/) - DIDecentral
 
+[Topics on the FEM Forum under the Identity Ring](https://ethereum-magicians.org/c/working-groups/identity-ring)
+
+[Topics on the FEM Forum under the "identity" tag](https://ethereum-magicians.org/tags/identity)
+
+
+
 # EIPs and Ethereum-related Standards
 
 [ERC-1056](https://github.com/ethereum/EIPs/issues/1056) - DID-compliant lightweight identity
@@ -26,7 +32,7 @@ Human identity is a key requirement for quadratic voting/funding/etc and other p
 
 [ERC-725 v2](https://github.com/ethereum/EIPs/issues/725)
 
-## Significant implementations
+# Significant implementations
 
 [uPort](https://www.uport.me/) - implements DID
 
