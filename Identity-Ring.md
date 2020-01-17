@@ -1,6 +1,6 @@
 # Purpose
 
-Discussions and coordinated experimentation for developing human identity systems. 
+This Ring is to begin discussions and coordinated experimentation for human identity systems.
 
 # Problem Statement
 
