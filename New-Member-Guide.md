@@ -29,5 +29,8 @@ This ring is responsible for organising events - in-person meetings, moderating 
 ## Our Ethos 
 The Magicians are guided by a proposed [Mission, Principles, and Practises ](https://github.com/ethereum-magicians/scrolls/wiki/Principles-of-the-Fellowship). Please read through that document!
 
+## Our Culture
+The Ethereum Magicians community is a very unique one. We use symbols like Sparkles ✨ and Unicorns 🦄 that makes us stand out. Read more about our culture, symbols and events in the [Ethereum Magicians Magic Culture](https://medium.com/ethereum-magicians/ethereum-magicians-magic-culture-ec1fd2e2901) article.
+
 ## Talk to us anytime, anywhere! 
-Our main channels for communication except Ethereum Magicians forum is Telegram https://t.me/ETHMagicians we are on Gitter too https://gitter.im/ethereum-magicians/Lobby. When you will post something on twitter, feel free to tag us @EthMagicians. 
+Our main channels for communication except Ethereum Magicians forum is [Telegram](https://t.me/ETHMagicians) we are on [Gitter](https://gitter.im/ethereum-magicians/Lobby) too (not very active, neither maintained). When you will post something on twitter, feel free to tag us [@EthMagicians](https://twitter.com/EthMagicians). 
